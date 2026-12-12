@@ -30,7 +30,7 @@ function RegionToggle({ region, onChange }: { region: Region; onChange: (r: Regi
   )
 }
 
-function TrendCard({ trend, full, onOpen }: { trend: Trend; full?: boolean; onOpen: () => void }) {
+function TrendCard({ trend, full, thumbs, onOpen }: { trend: Trend; full?: boolean; thumbs?: number; onOpen: () => void }) {
   const fire = trend.lane === 'catching-fire'
   const top = [...trend.videos].sort(byMultiple)[0]
   const topLine = top && [`@${top.handle}`, PLATFORM_NAME[top.platform], top.views != null ? fmtNum(top.views) : null, top.publishedAt ? fmtDate(top.publishedAt) : null].filter(Boolean).join(SEP)
@@ -38,7 +38,7 @@ function TrendCard({ trend, full, onOpen }: { trend: Trend; full?: boolean; onOp
     <button onClick={onOpen} className={`press flex flex-col rounded-2xl bg-surface text-left active:bg-elevated ${full ? 'w-full' : 'flex-none snap-start'}`} style={{ width: full ? undefined : 268, minHeight: 268, padding: 14, border: `1px solid ${fire ? '#FF5A1F40' : '#27272E'}` }}>
       <div className="flex w-full items-start justify-between">
         <div>
-          <CountUp id={trend.id} value={trend.multiple} className={`num block text-[28px] font-bold leading-8 ${fire ? 'fire-text' : 'text-t1'}`} />
+          <CountUp key={trend.id} id={trend.id} value={trend.multiple} className={`num block text-[28px] font-bold leading-8 ${fire ? 'fire-text' : 'text-t1'}`} />
           <span className="micro mt-0.5 block text-t3">Breakout</span>
         </div>
         <Sparkline spread={trend.spread} color={fire ? '#FF5A1F' : '#34D399'} />
@@ -46,7 +46,7 @@ function TrendCard({ trend, full, onOpen }: { trend: Trend; full?: boolean; onOp
       <div className="clamp2 mt-2.5 text-[15px] font-semibold leading-5 text-t1">{trend.name}</div>
       {topLine && <div className="mt-1 w-full truncate text-[12px] leading-4 text-t2">{topLine}</div>}
       <div className="mt-auto w-full pt-3">
-        <ThumbRow videos={trend.videos} max={full ? 5 : 3} />
+        <ThumbRow videos={trend.videos} max={thumbs ?? (full ? 5 : 3)} />
         <div className="mt-2.5 text-[12px] leading-4 text-t2">
           <span className="num text-[13px] font-bold text-t1">{fmtNum(trend.totalViews)}</span> views{SEP}<span className="num text-[13px] font-bold text-t1">{trend.creators}</span> creators
         </div>
@@ -105,7 +105,7 @@ function Feed({ region, setRegion, cat, setCat, onOpen, inert }: { inert: boolea
             <p className="mt-0.5 text-[13px] text-t2">Small creators, big jumps</p>
           </div>
           {fire.length === 1 ? (
-            <div className="mt-3 px-5"><TrendCard trend={fire[0]} full onOpen={() => onOpen(fire[0])} /></div>
+            <div className="mt-3 px-5"><TrendCard key={fire[0].id} trend={fire[0]} full thumbs={3} onOpen={() => onOpen(fire[0])} /></div>
           ) : (
             <div className="noscroll mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-1" style={{ scrollPaddingLeft: 20 }}>
               {fire.map((t) => <TrendCard key={t.id} trend={t} onOpen={() => onOpen(t)} />)}
