@@ -8,7 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
     "build:standalone": "vite build -c vite.standalone.config.ts && cp dist-standalone/index.html early-standalone.html",
-    "start": "python3 -m http.server 4175 --directory dist"
+    "start": "python3 -m http.server 4176 --directory dist"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

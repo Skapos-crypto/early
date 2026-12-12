@@ -129,7 +129,7 @@ function inUAE(t: Trend): boolean {
 export function briefText(t: Trend): string {
   const m = MOVES[t.id]
   const also = inUAE(t)
-  const tag = t.region === 'UAE' ? 'Catching fire in the UAE' : also ? 'Also starting in the UAE' : 'Not in the UAE yet'
+  const tag = t.region === 'UAE' ? 'Trending in the UAE' : also ? 'Also starting in the UAE' : 'Not in the UAE yet'
   const head = [t.name, `${fmtMult(t.multiple)} breakout`, `${fmtNum(t.totalViews)} views`, `${t.creators} creators`, tag].join(SEP)
   return `${head}.${m ? ` Your move: ${m.move}` : ''} Found with EARLY.`
 }
@@ -173,6 +173,20 @@ export function Business({ inert, hidden, onOpen }: { hidden: boolean; inert: bo
   const inCat = data.trends.filter((t) => t.category === biz.cat).sort((a, b) => b.multiple - a.multiple)
   const near = inCat.filter((t) => t.region === 'UAE')
   const abroad = inCat.filter((t) => t.region === 'global')
+  const nearSec = (
+    <section key="near" className="mt-7">
+      <h2 className="flex items-center gap-1.5 text-[18px] font-semibold leading-6">{Icon.flame} Catching fire near you</h2>
+      {near.length ? <div className="mt-3 flex flex-col gap-3">{near.map((t) => <BriefItem key={t.id} t={t} onOpen={() => onOpen(t)} />)}</div>
+        : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is catching fire in the UAE this week.</p>}
+    </section>
+  )
+  const abroadSec = (
+    <section key="abroad" className="mt-7">
+      <h2 className="text-[18px] font-semibold leading-6">Taking off abroad</h2>
+      {abroad.length ? <div className="mt-3 flex flex-col gap-3">{abroad.map((t) => <BriefItem key={t.id} t={t} abroad onOpen={() => onOpen(t)} />)}</div>
+        : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is taking off abroad this week.</p>}
+    </section>
+  )
   return (
     <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto px-5 pb-10" style={{ visibility: hidden ? 'hidden' : undefined }}>
       <header className="pt-5">
@@ -185,18 +199,7 @@ export function Business({ inert, hidden, onOpen }: { hidden: boolean; inert: bo
           return <button key={b.key} role="tab" aria-selected={on} onClick={() => setBiz(b)} className={`press h-9 flex-none rounded-full px-3.5 text-[13px] font-medium ${on ? 'bg-t1 text-canvas' : 'border border-hairline bg-surface text-t2'}`}>{b.label}</button>
         })}
       </div>
-      <div className="flex flex-col">
-        <section className="mt-7" style={{ order: near.length ? 1 : 2 }}>
-          <h2 className="flex items-center gap-1.5 text-[18px] font-semibold leading-6">{Icon.flame} Catching fire near you</h2>
-          {near.length ? <div className="mt-3 flex flex-col gap-3">{near.map((t) => <BriefItem key={t.id} t={t} onOpen={() => onOpen(t)} />)}</div>
-            : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is catching fire in the UAE this week.</p>}
-        </section>
-        <section className="mt-7" style={{ order: near.length ? 2 : 1 }}>
-          <h2 className="text-[18px] font-semibold leading-6">Taking off abroad</h2>
-          {abroad.length ? <div className="mt-3 flex flex-col gap-3">{abroad.map((t) => <BriefItem key={t.id} t={t} abroad onOpen={() => onOpen(t)} />)}</div>
-            : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is taking off abroad this week.</p>}
-        </section>
-      </div>
+      {near.length ? <>{nearSec}{abroadSec}</> : <>{abroadSec}{nearSec}</>}
       <p className="mt-8 text-[12px] leading-[18px] text-t3">This brief arrives every Monday on the Business plan{SEP}AED 180 a month.</p>
     </div>
   )
