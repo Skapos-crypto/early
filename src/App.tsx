@@ -342,7 +342,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="shell">
-        <aside className="brand">
+        <aside className="brand" inert={!!sheet}>
           <Wordmark size={40} />
           <p className="mt-4 text-[18px] leading-7 text-t2">See what's catching fire, before your feed does.</p>
           <ul className="num mt-8 space-y-2 text-[14px] text-t2">
