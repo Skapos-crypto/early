@@ -118,6 +118,14 @@ const MOVES: Record<string, { move: string; uae?: string }> = {
   'adventure-motorbike-trips': { move: 'Film an off-road route your guests can take, from the trail itself.' },
 }
 
+export function briefText(t: Trend): string {
+  const m = MOVES[t.id]
+  const also = m?.uae && data.trends.some((x) => x.id === m.uae && x.region === 'UAE')
+  const tag = t.region === 'UAE' ? 'Catching fire in the UAE' : also ? 'Also starting in the UAE' : 'Not in the UAE yet'
+  const head = [t.name, `${fmtMult(t.multiple)} breakout`, `${fmtNum(t.totalViews)} views`, `${t.creators} creators`, tag].join(SEP)
+  return `${head}.${m ? ` Your move: ${m.move}` : ''} Found with EARLY.`
+}
+
 function BriefItem({ t, abroad, onOpen }: { t: Trend; abroad?: boolean; onOpen: () => void }) {
   const top = [...t.videos].sort((a, b) => (b.multiple ?? 0) - (a.multiple ?? 0))[0]
   const m = MOVES[t.id]

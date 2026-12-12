@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
 import { toPng } from 'html-to-image'
 import { CATS, PLATFORM_NAME, PLATFORM_TAG, SEP, Trend, Video, data, fmtDate, fmtMult, fmtNum, today, totalVideos } from './data'
-import { BoostSheet, Business, ExplainSheet, Help, Sheet, store } from './extra'
+import { briefText, BoostSheet, Business, ExplainSheet, Help, Sheet, store } from './extra'
 import { CountUp, Icon, Sparkline, SpreadChart, ThumbFan, ThumbRow, Tile } from './ui'
 
 type Region = 'global' | 'UAE'
@@ -192,8 +192,17 @@ function VideoRow({ v }: { v: Video }) {
   )
 }
 
-function TrendPage({ trend, onBack, onCall, onHelp, inert }: { onHelp: () => void; trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
+function TrendPage({ trend, onBack, onCall, onHelp, inert, business }: { business: boolean; onHelp: () => void; trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
   const videos = [...trend.videos].sort(byMultiple)
+  const [copied, setCopied] = useState(false)
+  const timer = useRef<number | undefined>(undefined)
+  useEffect(() => () => window.clearTimeout(timer.current), [])
+  const copyTeam = async () => {
+    if (!(await copyText(briefText(trend)))) return
+    setCopied(true)
+    window.clearTimeout(timer.current)
+    timer.current = window.setTimeout(() => setCopied(false), 2000)
+  }
   return (
     <motion.div inert={inert} className="absolute inset-0 z-30 flex flex-col bg-canvas" initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ duration: 0.3, ease: [0.3, 0.7, 0.2, 1] }}>
       <div className="noscroll flex-1 overflow-y-auto px-5 pb-6">
@@ -226,7 +235,9 @@ function TrendPage({ trend, onBack, onCall, onHelp, inert }: { onHelp: () => voi
         <ul className="mt-1">{videos.map((v) => <VideoRow key={v.id} v={v} />)}</ul>
       </div>
       <div className="flex-none border-t border-hairline bg-canvas px-5 pb-5 pt-3">
-        <button onClick={onCall} className="press fire-bg h-[52px] w-full rounded-full text-[15px] font-bold text-canvas">{`Call it${SEP}${today()}`}</button>
+        {business
+          ? <button onClick={copyTeam} className="press fire-bg flex h-[52px] w-full items-center justify-center gap-2 rounded-full text-[15px] font-bold text-canvas">{Icon.copy}{copied ? 'Copied' : 'Copy for my team'}</button>
+          : <button onClick={onCall} className="press fire-bg h-[52px] w-full rounded-full text-[15px] font-bold text-canvas">{`Call it${SEP}${today()}`}</button>}
       </div>
     </motion.div>
   )
@@ -367,7 +378,7 @@ export default function App() {
               ))}
             </nav>
           </div>
-          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={callIt} onHelp={help} inert={!!sheet} />}</AnimatePresence>
+          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={callIt} onHelp={help} inert={!!sheet} business={tab === 'business'} />}</AnimatePresence>
           <AnimatePresence>
             {open && sheet === 'call' && <CallSheet key="call" trend={open} onClose={closeSheet} />}
             {sheet === 'explain' && <ExplainSheet key="explain" onClose={closeSheet} />}
