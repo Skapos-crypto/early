@@ -1,0 +1,2788 @@
+{
+ "generatedAt": "2026-12-12T08:50:22+00:00",
+ "window": {
+  "from": "2026-11-28",
+  "to": "2026-12-12"
+ },
+ "stats": {
+  "searches": [
+   {
+    "name": "beauty_global_catching-fire",
+    "totalCount": 19346
+   },
+   {
+    "name": "beauty_global_everywhere",
+    "totalCount": 8151
+   },
+   {
+    "name": "beauty_uae_catching-fire",
+    "totalCount": 206
+   },
+   {
+    "name": "beauty_uae_everywhere",
+    "totalCount": 98
+   },
+   {
+    "name": "fitness_global_catching-fire",
+    "totalCount": 7325
+   },
+   {
+    "name": "fitness_global_everywhere",
+    "totalCount": 3041
+   },
+   {
+    "name": "fitness_uae_catching-fire",
+    "totalCount": 39
+   },
+   {
+    "name": "fitness_uae_everywhere",
+    "totalCount": 12
+   },
+   {
+    "name": "food_global_catching-fire",
+    "totalCount": 8633
+   },
+   {
+    "name": "food_global_everywhere",
+    "totalCount": 4554
+   },
+   {
+    "name": "food_uae_catching-fire",
+    "totalCount": 59
+   },
+   {
+    "name": "food_uae_everywhere",
+    "totalCount": 30
+   },
+   {
+    "name": "home_global_catching-fire",
+    "totalCount": 8704
+   },
+   {
+    "name": "home_global_everywhere",
+    "totalCount": 3697
+   },
+   {
+    "name": "home_uae_catching-fire",
+    "totalCount": 27
+   },
+   {
+    "name": "home_uae_everywhere",
+    "totalCount": 8
+   },
+   {
+    "name": "travel_global_catching-fire",
+    "totalCount": 3528
+   },
+   {
+    "name": "travel_global_everywhere",
+    "totalCount": 1424
+   },
+   {
+    "name": "travel_uae_catching-fire",
+    "totalCount": 77
+   },
+   {
+    "name": "travel_uae_everywhere",
+    "totalCount": 36
+   },
+   {
+    "name": "uae_open_offset0",
+    "totalCount": 22691
+   },
+   {
+    "name": "uae_open_offset100",
+    "totalCount": 22691
+   }
+  ],
+  "fetched": 1052,
+  "kept": 653,
+  "boostsDropped": 358,
+  "unique": 1011
+ },
+ "trends": [
+  {
+   "id": "asmr-scrub-cleaning",
+   "name": "ASMR scrub cleaning",
+   "category": "home and lifestyle",
+   "region": "global",
+   "lane": "everywhere",
+   "whySpreading": "Cleaners post satisfying sound-on scrubbing of sinks, pans and kitchens under #cleantok and #asmr.",
+   "multiple": 249.19,
+   "creators": 3,
+   "totalViews": 66139297,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T16:00:15.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 6400000
+    },
+    {
+     "date": "2026-11-29",
+     "views": 6400000
+    },
+    {
+     "date": "2026-11-30",
+     "views": 6400000
+    },
+    {
+     "date": "2026-12-01",
+     "views": 6400000
+    },
+    {
+     "date": "2026-12-02",
+     "views": 6400000
+    },
+    {
+     "date": "2026-12-03",
+     "views": 6400000
+    },
+    {
+     "date": "2026-12-04",
+     "views": 6400000
+    },
+    {
+     "date": "2026-12-05",
+     "views": 56000000
+    },
+    {
+     "date": "2026-12-06",
+     "views": 59739297
+    },
+    {
+     "date": "2026-12-07",
+     "views": 59739297
+    },
+    {
+     "date": "2026-12-08",
+     "views": 66139297
+    },
+    {
+     "date": "2026-12-09",
+     "views": 66139297
+    },
+    {
+     "date": "2026-12-10",
+     "views": 66139297
+    },
+    {
+     "date": "2026-12-11",
+     "views": 66139297
+    },
+    {
+     "date": "2026-12-12",
+     "views": 66139297
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_65e11d0cd20f47c25edfa0cf9a0f",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@the_ronskaa/video/7715634844612447501",
+     "handle": "the_ronskaa",
+     "displayName": "the_ronskaa",
+     "followers": 143157,
+     "views": 49600000,
+     "likes": 2100000,
+     "comments": 28700,
+     "shares": 578100,
+     "multiple": 346.47,
+     "publishedAt": "2026-12-05T02:04:03.000Z",
+     "caption": "the fluffiest breakfast ever ☁ #asmr #thriftstore #asmrvideo #cleantok #restoration ",
+     "thumb": "assets/thumbs/cnt_65e11d0cd20f47c25edfa0cf9a0f.jpg",
+     "avatar": "assets/avatars/prf_a5d64745f64246777a322782b74e.jpg",
+     "duration": 61
+    },
+    {
+     "id": "cnt_22ecfad03b31452afc28567d2035",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgn3PRfBN-i/",
+     "handle": "cleanwithjanne",
+     "displayName": "Clean with Janne ✨",
+     "followers": 13306,
+     "views": 3739297,
+     "likes": 75274,
+     "comments": 24,
+     "shares": null,
+     "multiple": 281.02,
+     "publishedAt": "2026-12-06T21:53:07.000Z",
+     "caption": "Sunday cleaning 🩵✨\n\n*unbezahlte Werbung \n\n#cleaningproducts #cleaningtools #asmr #cleaningtips #cleantok",
+     "thumb": "assets/thumbs/cnt_22ecfad03b31452afc28567d2035.jpg",
+     "avatar": "assets/avatars/prf_4c79e16c801131d6de81ed63a0d0.jpg",
+     "duration": 10.866
+    },
+    {
+     "id": "cnt_efec9b56089ebd94334da570716e",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@cleanpeaceasmr/video/7713252686220578079",
+     "handle": "cleanpeaceasmr",
+     "displayName": "Clean Peace ASMR ✨",
+     "followers": 29444,
+     "views": 6400000,
+     "likes": 277400,
+     "comments": 852,
+     "shares": 16300,
+     "multiple": 217.36,
+     "publishedAt": "2026-11-28T16:00:15.000Z",
+     "caption": "Deep Sink Scrub ✨#scrubbing #satisfying #cleaning #asmrcleaning #asmr ",
+     "thumb": "assets/thumbs/cnt_efec9b56089ebd94334da570716e.jpg",
+     "avatar": "assets/avatars/prf_d70e8cc15363b39eaebea0e7b754.jpg",
+     "duration": 114
+    },
+    {
+     "id": "cnt_c69d3707ff8946389e0233c9f9c6",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@the_ronskaa/video/7716775699050138911",
+     "handle": "the_ronskaa",
+     "displayName": "the_ronskaa",
+     "followers": 143157,
+     "views": 6400000,
+     "likes": 161800,
+     "comments": 1667,
+     "shares": 26300,
+     "multiple": 44.71,
+     "publishedAt": "2026-12-08T03:51:21.000Z",
+     "caption": "a little sparkle never hurt… or did it? ✨🍳#asmr #asmrsounds #thriftstore #cleantok #restoration ",
+     "thumb": "assets/thumbs/cnt_c69d3707ff8946389e0233c9f9c6.jpg",
+     "avatar": "assets/avatars/prf_a5d64745f64246777a322782b74e.jpg",
+     "duration": 61
+    }
+   ]
+  },
+  {
+   "id": "loaded-chocolate-desserts",
+   "name": "Loaded chocolate desserts",
+   "category": "food and drink",
+   "region": "global",
+   "lane": "everywhere",
+   "whySpreading": "Bakeries and cafes are showing off over-filled chocolate bakes such as Ferrero cookie pies, a chocolate cloud cake and chocolate souffle for their December menus.",
+   "multiple": 128.81,
+   "creators": 5,
+   "totalViews": 17291098,
+   "platforms": [
+    "instagram"
+   ],
+   "firstSeen": "2026-12-01T20:15:36.000Z",
+   "spread": [
+    {
+     "date": "2026-12-01",
+     "views": 1497995
+    },
+    {
+     "date": "2026-12-02",
+     "views": 1497995
+    },
+    {
+     "date": "2026-12-03",
+     "views": 1497995
+    },
+    {
+     "date": "2026-12-04",
+     "views": 1497995
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1497995
+    },
+    {
+     "date": "2026-12-06",
+     "views": 13188197
+    },
+    {
+     "date": "2026-12-07",
+     "views": 13188197
+    },
+    {
+     "date": "2026-12-08",
+     "views": 13188197
+    },
+    {
+     "date": "2026-12-09",
+     "views": 17148644
+    },
+    {
+     "date": "2026-12-10",
+     "views": 17291098
+    },
+    {
+     "date": "2026-12-11",
+     "views": 17291098
+    },
+    {
+     "date": "2026-12-12",
+     "views": 17291098
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_0ae15d25b4a99b696163f87948cf",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgvYo7TtBJU/",
+     "handle": "thesweethousebakerynotts",
+     "displayName": "The Sweet House Bakery",
+     "followers": 9019,
+     "views": 3596682,
+     "likes": 110612,
+     "comments": 142,
+     "shares": null,
+     "multiple": 398.79,
+     "publishedAt": "2026-12-09T20:02:12.000Z",
+     "caption": "Our Ferrero cookie pie is in store now! \n\nChocolate cookie dough filled with chocolate spread, hazelnut spread, Ferreros, Kinder Buenos before being topped with more chocolate! \n\nIn store now! \n\n📍 16 Roma Court, NG4 2JN\n⏰ 10-3pm, Wednesday-Saturday\n\n#bakery #notts #nottingham #kinderbueno #foodie",
+     "thumb": "assets/thumbs/cnt_0ae15d25b4a99b696163f87948cf.jpg",
+     "avatar": "assets/avatars/prf_691092592a80f9cc96ee34ee1403.jpg",
+     "duration": 12.049
+    },
+    {
+     "id": "cnt_63bc58a0cbed81d9727963a1770e",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgmuvzyBjrO/",
+     "handle": "food_reel5",
+     "displayName": "Food Videos",
+     "followers": 31972,
+     "views": 7296874,
+     "likes": 148334,
+     "comments": 58,
+     "shares": null,
+     "multiple": 228.23,
+     "publishedAt": "2026-12-06T11:19:28.000Z",
+     "caption": "This Chocolate Bite Hits Different! 🍫🤯 #ChocolateLover #SweetTreat #Foodie #Relaxing",
+     "thumb": "assets/thumbs/cnt_63bc58a0cbed81d9727963a1770e.jpg",
+     "avatar": "assets/avatars/prf_0f8901784764e323ea21378769fb.jpg",
+     "duration": 13.467
+    },
+    {
+     "id": "cnt_ee4c50df552cf7a07eb3fae9a164",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgaz3ZdNIFw/",
+     "handle": "thesweethousebakerynotts",
+     "displayName": "The Sweet House Bakery",
+     "followers": 9019,
+     "views": 1497995,
+     "likes": 32054,
+     "comments": 122,
+     "shares": null,
+     "multiple": 166.09,
+     "publishedAt": "2026-12-01T20:15:36.000Z",
+     "caption": "Our December menu is in store from tomorrow and we’ve got loads of festive bakes on the menu! \n\nThis one’s our Black Forest brownie cookie pie!\n\nChocolate cookie dough, cherry jam, glacé cherries, brownie chunks, milk chocolate and dark chocolate filled then topped with pretzels, more cherries and glitter! \n\nWe’ve got our Christmas pre-order menu dropping at the end of the week as well so keep an eye on our socials for that 👀\n\n#bakery #notts #nottingham #foodie #uk",
+     "thumb": "assets/thumbs/cnt_ee4c50df552cf7a07eb3fae9a164.jpg",
+     "avatar": "assets/avatars/prf_691092592a80f9cc96ee34ee1403.jpg",
+     "duration": 15.333
+    },
+    {
+     "id": "cnt_ae220969c3813dc5ced103fa2598",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgnOKP9hnJG/",
+     "handle": "chocoberry_cafe",
+     "displayName": "Chocoberry",
+     "followers": 48000,
+     "views": 4393328,
+     "likes": 49312,
+     "comments": 78,
+     "shares": null,
+     "multiple": 91.53,
+     "publishedAt": "2026-12-06T15:56:00.000Z",
+     "caption": "Cold outside. Cloud inside. ❄️\nChocolate sponge, ganache and sweet cream under a soft snowy dusting. The only snow day we’re happy about.\n\nTag your dessert partner 👇\n\n#cloudcake #dessert #winter #festive #christmastime \n\n[chocoberry, cafe, food, drinks, coffee, matcha, viral dessert, chocolate, holiday season]",
+     "thumb": "assets/thumbs/cnt_ae220969c3813dc5ced103fa2598.jpg",
+     "avatar": "assets/avatars/prf_d312f5a673b5b4fd267a4576491c.jpg",
+     "duration": 7.966
+    },
+    {
+     "id": "cnt_5e4b5160d1d689494e1c4392062d",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgwdeNPx2OK/",
+     "handle": "cafecarlton",
+     "displayName": "Cafe Carlton",
+     "followers": 7259,
+     "views": 363765,
+     "likes": 17348,
+     "comments": 25,
+     "shares": null,
+     "multiple": 50.11,
+     "publishedAt": "2026-12-09T07:00:01.000Z",
+     "caption": "chocolate paradise\n\n#carlton #melbeats #melbourne #latenight #dessert",
+     "thumb": "assets/thumbs/cnt_5e4b5160d1d689494e1c4392062d.jpg",
+     "avatar": "assets/avatars/prf_9f4d6b60eba081adbda801c35e63.jpg",
+     "duration": 10.539
+    },
+    {
+     "id": "cnt_ebdd9dc2c5c97812c300bc39944d",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgxpEmJBuQl/",
+     "handle": "zenirorestaurants",
+     "displayName": "ZENIRŌ RESTAURANTS",
+     "followers": 9445,
+     "views": 142454,
+     "likes": 1755,
+     "comments": 2,
+     "shares": null,
+     "multiple": 15.08,
+     "publishedAt": "2026-12-10T17:00:05.000Z",
+     "caption": "Une note chocolatée pour terminer le repas chez Zenirō. \nLe soufflé au chocolat, accompagné d’une glace au sésame, joue sur le contraste entre la gourmandise du chocolat et les notes délicatement torréfiées du sésame.\n\nA chocolatey note to end your meal at Zenirō. \nThe chocolate soufflé is served with sesame ice cream, bringing together the richness of chocolate and the delicate roasted notes of sesame.\n\n📍 Zenirō – Nice\n\n#zeniro #restaurant #nice #frenchriviera #chocolatedessert",
+     "thumb": "assets/thumbs/cnt_ebdd9dc2c5c97812c300bc39944d.jpg",
+     "avatar": "assets/avatars/prf_1fc48466e80e21bb867f2d133a99.jpg",
+     "duration": 23.102
+    }
+   ]
+  },
+  {
+   "id": "diy-christmas-crafts",
+   "name": "DIY Christmas crafts",
+   "category": "home and lifestyle",
+   "region": "global",
+   "lane": "everywhere",
+   "whySpreading": "Makers show cheap handmade decorations, like snowmen from old baubles, a cotton wall tree and crocheted star garlands, as an alternative to buying them.",
+   "multiple": 51.86,
+   "creators": 5,
+   "totalViews": 28804587,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-12-01T20:40:33.000Z",
+   "spread": [
+    {
+     "date": "2026-12-01",
+     "views": 1500000
+    },
+    {
+     "date": "2026-12-02",
+     "views": 14900000
+    },
+    {
+     "date": "2026-12-03",
+     "views": 23272280
+    },
+    {
+     "date": "2026-12-04",
+     "views": 26572280
+    },
+    {
+     "date": "2026-12-05",
+     "views": 26572280
+    },
+    {
+     "date": "2026-12-06",
+     "views": 26572280
+    },
+    {
+     "date": "2026-12-07",
+     "views": 28804587
+    },
+    {
+     "date": "2026-12-08",
+     "views": 28804587
+    },
+    {
+     "date": "2026-12-09",
+     "views": 28804587
+    },
+    {
+     "date": "2026-12-10",
+     "views": 28804587
+    },
+    {
+     "date": "2026-12-11",
+     "views": 28804587
+    },
+    {
+     "date": "2026-12-12",
+     "views": 28804587
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_a4b9cdb180ee2222eb3833755349",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@justyanastudio/video/7715514197089455393",
+     "handle": "justyanastudio",
+     "displayName": "justyanastudio",
+     "followers": 25135,
+     "views": 3300000,
+     "likes": 183700,
+     "comments": 739,
+     "shares": 17800,
+     "multiple": 131.29,
+     "publishedAt": "2026-12-04T18:15:40.000Z",
+     "caption": "This is actually genius💚 DIY EASY Christmas Gift Box Idea #diy #christmas #giftbox #papercraft",
+     "thumb": "assets/thumbs/cnt_a4b9cdb180ee2222eb3833755349.jpg",
+     "avatar": "assets/avatars/prf_647c15709d807c28fac7065a99df.jpg",
+     "duration": 24
+    },
+    {
+     "id": "cnt_8bc42a15cb34ca00cf93483678a7",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgfBMBlouoV/",
+     "handle": "amalie.iselin",
+     "displayName": "Amalie Iselin Eide",
+     "followers": 69767,
+     "views": 8372280,
+     "likes": 298107,
+     "comments": 399,
+     "shares": null,
+     "multiple": 120.0,
+     "publishedAt": "2026-12-03T11:28:06.000Z",
+     "caption": "24 days of craftsmas🎄 day 3 \n\n#christmascrafting #craftsmas #christmasdiy #homemadechristmasdecorations #diy",
+     "thumb": "assets/thumbs/cnt_8bc42a15cb34ca00cf93483678a7.jpg",
+     "avatar": "assets/avatars/prf_46f5d5acbfc82c586cd156a0dc76.jpg",
+     "duration": 18.466
+    },
+    {
+     "id": "cnt_9c9f8ea35eed429daf7876a60c70",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@justyanastudio/video/7714438272805653799",
+     "handle": "justyanastudio",
+     "displayName": "justyanastudio",
+     "followers": 25135,
+     "views": 1500000,
+     "likes": 85300,
+     "comments": 291,
+     "shares": 12800,
+     "multiple": 59.68,
+     "publishedAt": "2026-12-01T20:40:33.000Z",
+     "caption": "DIY Easy Christmas Card Idea🎄 Cute and Unique Gift Card ✨  #diy #christmas #giftidea #card #papercraft ",
+     "thumb": "assets/thumbs/cnt_9c9f8ea35eed429daf7876a60c70.jpg",
+     "avatar": "assets/avatars/prf_647c15709d807c28fac7065a99df.jpg",
+     "duration": 29
+    },
+    {
+     "id": "cnt_d6331fbfbb53f1343cea572dcfff",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgpk4VSKn_3/",
+     "handle": "ilh.ios",
+     "displayName": "Ilona | Ilhios",
+     "followers": 50678,
+     "views": 2232307,
+     "likes": 130570,
+     "comments": 165,
+     "shares": null,
+     "multiple": 44.05,
+     "publishedAt": "2026-12-07T13:52:08.000Z",
+     "caption": "why buy the viral star garlands when you can make them?\n\n#crochet #diy #garland",
+     "thumb": "assets/thumbs/cnt_d6331fbfbb53f1343cea572dcfff.jpg",
+     "avatar": "assets/avatars/prf_5df1e6afeb82c0c972308367e799.jpg",
+     "duration": 32.9
+    },
+    {
+     "id": "cnt_e7f2da47268411354d55a1737189",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@nirozframe/video/7714561244467842326",
+     "handle": "nirozframe",
+     "displayName": "Niroz Frame",
+     "followers": 62186,
+     "views": 2700000,
+     "likes": 99400,
+     "comments": 351,
+     "shares": 30400,
+     "multiple": 43.42,
+     "publishedAt": "2026-12-02T23:35:00.000Z",
+     "caption": "Glowing Cotton Wall Christmas Tree DIY 🎄✨❄️ With just LED strips and fluffy cotton batting, this creative DIY turns a plain wall into a magical snowy Christmas tree. The warm golden glow shining through the soft cotton makes the finished tree feel cosy, festive and truly enchanting. Would you try this DIY project yourself? 😍 #Fyp #Diy #Tutorial #Christmas #HomeDecor",
+     "thumb": "assets/thumbs/cnt_e7f2da47268411354d55a1737189.jpg",
+     "avatar": "assets/avatars/prf_226a0bd3265834eea44766134f6b.jpg",
+     "duration": 15
+    },
+    {
+     "id": "cnt_b47a662ad26937c00d4a9079bd06",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@kreativesfunkeln/video/7714787390392438038",
+     "handle": "kreativesfunkeln",
+     "displayName": "kreativesfunkeln",
+     "followers": 259502,
+     "views": 10700000,
+     "likes": 111000,
+     "comments": 475,
+     "shares": 3865,
+     "multiple": 41.23,
+     "publishedAt": "2026-12-02T19:15:21.000Z",
+     "caption": "DIY Schneemänner basteln ❄️☺️ Einfache Upcycling Idee um alte Weihnachtskugeln in eine süße Weihnachtsdekoration zu verwandeln.☺️ #weihnachtsdeko #weihnachtsbasteln #christmascraft #weihnachten #diy",
+     "thumb": "assets/thumbs/cnt_b47a662ad26937c00d4a9079bd06.jpg",
+     "avatar": "assets/avatars/prf_72064b4edb0e6918610216076eb5.jpg",
+     "duration": 60
+    }
+   ]
+  },
+  {
+   "id": "abu-dhabi-grand-prix",
+   "name": "Abu Dhabi Grand Prix weekend",
+   "category": "places and travel",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Fans posted paddock and trackside clips from the F1 finale at Yas Marina, including Kim Kardashian with Lewis Hamilton at Ferrari and the Imagine Dragons show.",
+   "multiple": 48.95,
+   "creators": 6,
+   "totalViews": 7853972,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-12-05T16:06:38.000Z",
+   "spread": [
+    {
+     "date": "2026-12-05",
+     "views": 1891706
+    },
+    {
+     "date": "2026-12-06",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-07",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-08",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-09",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-10",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-11",
+     "views": 7853972
+    },
+    {
+     "date": "2026-12-12",
+     "views": 7853972
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_12b99c6a6ef27b19b1a6a9a17272",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgnIlhiCZeP/",
+     "handle": "theoliviahartley",
+     "displayName": "Olivia Hartley",
+     "followers": 34766,
+     "views": 3665897,
+     "likes": 382190,
+     "comments": 519,
+     "shares": null,
+     "multiple": 105.44,
+     "publishedAt": "2026-12-06T15:06:04.000Z",
+     "caption": "it’s been a good one 🫡🏎️\n\n#Formula1 #F1 #AbuDhabiGP #KimiAntonelli",
+     "thumb": "assets/thumbs/cnt_12b99c6a6ef27b19b1a6a9a17272.jpg",
+     "avatar": "assets/avatars/prf_3dd39182981edd644f5763883f57.jpg",
+     "duration": 19.266
+    },
+    {
+     "id": "cnt_3e09f766e37f07124940cb3d093e",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@alenpalander/video/7716163286143716629",
+     "handle": "alenpalander",
+     "displayName": "Alen Palander",
+     "followers": 14518,
+     "views": 879600,
+     "likes": 47600,
+     "comments": 278,
+     "shares": 4083,
+     "multiple": 60.59,
+     "publishedAt": "2026-12-06T12:14:30.000Z",
+     "caption": "@Kim Kardashian joins Scuderia Ferrari with @Lewis Hamilton in Abu Dhabi 🇦🇪  #AbuDhabiGP #kimkardashian #lewishamilton #Formula1",
+     "thumb": "assets/thumbs/cnt_3e09f766e37f07124940cb3d093e.jpg",
+     "avatar": "assets/avatars/prf_78831ffaf534570ca2715e8009d9.jpg",
+     "duration": 17
+    },
+    {
+     "id": "cnt_ca72d38d167ce2da4d1d134e6bde",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DglTRAQo0w-/",
+     "handle": "inna_fitness_dxb",
+     "displayName": "Vangelieva Inna / Fitness Trainer",
+     "followers": 26450,
+     "views": 1449006,
+     "likes": 93759,
+     "comments": 577,
+     "shares": null,
+     "multiple": 54.78,
+     "publishedAt": "2026-12-05T22:01:08.000Z",
+     "caption": "@imaginedragons ❤️‍🔥💔 F1 Abu Dhabi",
+     "thumb": "assets/thumbs/cnt_ca72d38d167ce2da4d1d134e6bde.jpg",
+     "avatar": "assets/avatars/prf_e53548bfc8737cc609eeb1a83f17.jpg",
+     "duration": 35.014
+    },
+    {
+     "id": "cnt_73aae56b34671d9216bf739f7a31",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@f1emyy/video/7715852014047038742",
+     "handle": "f1emyy",
+     "displayName": "F1emy",
+     "followers": 10268,
+     "views": 442700,
+     "likes": 23000,
+     "comments": 872,
+     "shares": 1761,
+     "multiple": 43.11,
+     "publishedAt": "2026-12-05T16:06:38.000Z",
+     "caption": "Yas Marina 2026 🇦🇪 #racingprincess #simracing #f1 #abudhabigp #yasmarinacircuit @Yas Marina Circuit ",
+     "thumb": "assets/thumbs/cnt_73aae56b34671d9216bf739f7a31.jpg",
+     "avatar": "assets/avatars/prf_776b69d20fdee16a6aa6e8e155e1.jpg",
+     "duration": 117
+    },
+    {
+     "id": "cnt_efbb20f1768da5eb80f24c2dc06a",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgnNkB9quiI/",
+     "handle": "nixonite",
+     "displayName": "Mariano Carchio - Content Creator",
+     "followers": 33788,
+     "views": 894107,
+     "likes": 63653,
+     "comments": 451,
+     "shares": null,
+     "multiple": 26.46,
+     "publishedAt": "2026-12-06T15:48:52.000Z",
+     "caption": "Escenas surreales desde el GP de Abu Dhabi",
+     "thumb": "assets/thumbs/cnt_efbb20f1768da5eb80f24c2dc06a.jpg",
+     "avatar": "assets/avatars/prf_096cf0ed774802ab70ac9ea0ce82.jpg",
+     "duration": 23.613
+    },
+    {
+     "id": "cnt_6b145d7de1175801776c84f7d28e",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgnCyINujQO/",
+     "handle": "newyorker",
+     "displayName": "Sean Sudarshan Rajan",
+     "followers": 120209,
+     "views": 522662,
+     "likes": 7917,
+     "comments": 140,
+     "shares": null,
+     "multiple": 4.35,
+     "publishedAt": "2026-12-06T14:16:51.000Z",
+     "caption": "F1 Season Finale #AbuDhabi #F1\n.\n.\n.\n.\n#love #fashion #luxurylifestyle \n@thebillionairesclub",
+     "thumb": "assets/thumbs/cnt_6b145d7de1175801776c84f7d28e.jpg",
+     "avatar": "assets/avatars/prf_3ff5671b1f506151304df038bf68.jpg",
+     "duration": 15.602
+    }
+   ]
+  },
+  {
+   "id": "must-eat-in-my-city",
+   "name": "Must Eat In My City",
+   "category": "food and drink",
+   "region": "global",
+   "lane": "everywhere",
+   "whySpreading": "Creators tag local food spots with #musteatinmycity, and one caption says you can order the food on TikTok by tapping the green tag.",
+   "multiple": 41.55,
+   "creators": 3,
+   "totalViews": 3440000,
+   "platforms": [
+    "tiktok"
+   ],
+   "firstSeen": "2026-12-01T19:18:30.000Z",
+   "spread": [
+    {
+     "date": "2026-12-01",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-02",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-03",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-04",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-05",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-06",
+     "views": 2400000
+    },
+    {
+     "date": "2026-12-07",
+     "views": 3440000
+    },
+    {
+     "date": "2026-12-08",
+     "views": 3440000
+    },
+    {
+     "date": "2026-12-09",
+     "views": 3440000
+    },
+    {
+     "date": "2026-12-10",
+     "views": 3440000
+    },
+    {
+     "date": "2026-12-11",
+     "views": 3440000
+    },
+    {
+     "date": "2026-12-12",
+     "views": 3440000
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_099ebbd8c73c248e268a0df5ae9b",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@gadzooks2025/video/7716633130110684446",
+     "handle": "gadzooks2025",
+     "displayName": "Gadzooks",
+     "followers": 15653,
+     "views": 903500,
+     "likes": 119200,
+     "comments": 2946,
+     "shares": 3237,
+     "multiple": 57.72,
+     "publishedAt": "2026-12-07T18:38:09.000Z",
+     "caption": "#fyp #foryoupage #musteatinmycity #coffee #lunchinmycity ",
+     "thumb": "assets/thumbs/cnt_099ebbd8c73c248e268a0df5ae9b.jpg",
+     "avatar": "assets/avatars/prf_65d4a4ae4a041c3e9b59f902832c.jpg",
+     "duration": 30
+    },
+    {
+     "id": "cnt_867648234f4f98bd53d2d9679c61",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@thatfamousfamily/video/7714417071706164493",
+     "handle": "thatfamousfamily",
+     "displayName": "That Famous Family ✔️",
+     "followers": 57767,
+     "views": 2400000,
+     "likes": 26300,
+     "comments": 174,
+     "shares": 2269,
+     "multiple": 41.55,
+     "publishedAt": "2026-12-01T19:18:30.000Z",
+     "caption": "Did you know you can order food on TikTok!? Click the green tag to order your brunch right now! #myfirstwatchorder #food #foodie #musteatinmycity ",
+     "thumb": "assets/thumbs/cnt_867648234f4f98bd53d2d9679c61.jpg",
+     "avatar": "assets/avatars/prf_0bd626d8227dc9ea375d31075040.jpg",
+     "duration": 24
+    },
+    {
+     "id": "cnt_bb1cff3f1519b880fc15e76eeee3",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@reallyhungri/video/7716636903319080222",
+     "handle": "reallyhungri",
+     "displayName": "ri ᯓ★",
+     "followers": 13114,
+     "views": 136500,
+     "likes": 20700,
+     "comments": 27,
+     "shares": 2820,
+     "multiple": 10.41,
+     "publishedAt": "2026-12-07T18:52:41.000Z",
+     "caption": "📍Ricee Sushi Express, 182 East 86th St, New York, NY 10028 #nyc #foodtok #musteatinmycity #nycfood #foodie nyc new york city restaurants food foodie taste test mukbang recommendations deals cheap eats japanese cuisine sushi pay by weight bar",
+     "thumb": "assets/thumbs/cnt_bb1cff3f1519b880fc15e76eeee3.jpg",
+     "avatar": "assets/avatars/prf_dcb2f1425a6c2f0ba4f83655d68b.jpg",
+     "duration": 8
+    }
+   ]
+  },
+  {
+   "id": "zara-winter-hauls",
+   "name": "Zara winter hauls",
+   "category": "beauty and fashion",
+   "region": "global",
+   "lane": "everywhere",
+   "whySpreading": "Shoppers share their new-in Zara Christmas looks, boots and the ski collection, with item references in the captions.",
+   "multiple": 38.67,
+   "creators": 4,
+   "totalViews": 1109361,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-29T18:16:00.000Z",
+   "spread": [
+    {
+     "date": "2026-11-29",
+     "views": 941300
+    },
+    {
+     "date": "2026-11-30",
+     "views": 941300
+    },
+    {
+     "date": "2026-12-01",
+     "views": 941300
+    },
+    {
+     "date": "2026-12-02",
+     "views": 941300
+    },
+    {
+     "date": "2026-12-03",
+     "views": 1087437
+    },
+    {
+     "date": "2026-12-04",
+     "views": 1087437
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1087437
+    },
+    {
+     "date": "2026-12-06",
+     "views": 1087437
+    },
+    {
+     "date": "2026-12-07",
+     "views": 1109361
+    },
+    {
+     "date": "2026-12-08",
+     "views": 1109361
+    },
+    {
+     "date": "2026-12-09",
+     "views": 1109361
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1109361
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1109361
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1109361
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_0ba9708f75171a39769824515743",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@patii.barbosa/video/7713658852297723169",
+     "handle": "patii.barbosa",
+     "displayName": "pati🪩",
+     "followers": 10336,
+     "views": 643600,
+     "likes": 31100,
+     "comments": 95,
+     "shares": 3372,
+     "multiple": 62.27,
+     "publishedAt": "2026-11-29T18:16:00.000Z",
+     "caption": "Christmas looks w/ ZARA 🫂🫂🫂🫂 Refes:  Pantalón terciopelo lentejuelas 8932/960 Top metalizado 8146/101❤️ #zara #zarahaul #zaranewin #OOTD #haul ",
+     "thumb": "assets/thumbs/cnt_0ba9708f75171a39769824515743.jpg",
+     "avatar": "assets/avatars/prf_dd9a020145c9829e2a6a81346b06.jpg",
+     "duration": 30
+    },
+    {
+     "id": "cnt_14ee1f004b4640c702922dae3dc6",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@ellabellablake/video/7713718975628102945",
+     "handle": "ellabellablake",
+     "displayName": "Ella Bella Blake",
+     "followers": 5534,
+     "views": 297700,
+     "likes": 15600,
+     "comments": 59,
+     "shares": 394,
+     "multiple": 53.79,
+     "publishedAt": "2026-11-29T22:09:21.000Z",
+     "caption": "Every time I step in Zara I walk out with a dopamine fix. 💘🤭#zara#zarahaul#newinzara#shoppingaddict#ootd ",
+     "thumb": "assets/thumbs/cnt_14ee1f004b4640c702922dae3dc6.jpg",
+     "avatar": "assets/avatars/prf_3941e292ec728d32e89676560ed9.jpg",
+     "duration": 61
+    },
+    {
+     "id": "cnt_e31bb4b1bfbcf558d05b8f806feb",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgfcjLLuoD4/",
+     "handle": "niemaszniemasz",
+     "displayName": "niemaszniemasz | życie w górach, natura, outdoor i retro vibez",
+     "followers": 6206,
+     "views": 146137,
+     "likes": 6075,
+     "comments": 179,
+     "shares": null,
+     "multiple": 23.55,
+     "publishedAt": "2026-12-03T15:30:50.000Z",
+     "caption": "Narciarska kolekcja Zary sprowadza się do tego, że chłopcy idą w góry a dziewczyny czekają na nich z drinkiem i ładnie wyglądają i ja mam z tym problem bo mnie wkurza takie przedstawianie sprawy i może znów się zesralam, zaraz mi ktoś powie że przesadzam może i że przecież to nie są poważne outdoorowe ciuchy. No nie są ale powielanie takich stereotypów w świecie w którym kobiety robią w górach super rzeczy to po prostu żenada. Pomijam totalnie aspekt jakości tych rzeczy. Chodzi mi o edytorial. \n\nJak tam dziewczyny? Utożsamiacie się z takimi aspiracjami narciarskimi jakie proponuje nam Zara? \n\n#outdoor #narty #rant #selfcare",
+     "thumb": "assets/thumbs/cnt_e31bb4b1bfbcf558d05b8f806feb.jpg",
+     "avatar": "assets/avatars/prf_013d4d2651ae7a249ade8587dc9b.jpg",
+     "duration": 48.9
+    },
+    {
+     "id": "cnt_0b30acd2beaa6cffaced5ef4fd2b",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgpzvpiNlI_/",
+     "handle": "salwas.studio",
+     "displayName": "Salwa",
+     "followers": 8261,
+     "views": 21924,
+     "likes": 346,
+     "comments": 1,
+     "shares": null,
+     "multiple": 2.65,
+     "publishedAt": "2026-12-07T16:01:15.000Z",
+     "caption": "Outfit check. But boots are main character 🖤\n\nFull outfit: @zara \nBoots: @zara \n\n#Outfit #ootd #outfitinspiration #zara",
+     "thumb": "assets/thumbs/cnt_0b30acd2beaa6cffaced5ef4fd2b.jpg",
+     "avatar": "assets/avatars/prf_7140cbd6fd6910cecc2352204230.jpg",
+     "duration": 10.47
+    }
+   ]
+  },
+  {
+   "id": "dubai-skyline-views",
+   "name": "Dubai skyline views",
+   "category": "places and travel",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Photographers and visitors share striking looks at the Dubai skyline, from a sunrise framed from 85 km away to the view from the top of the Burj Khalifa.",
+   "multiple": 32.09,
+   "creators": 4,
+   "totalViews": 11512827,
+   "platforms": [
+    "instagram"
+   ],
+   "firstSeen": "2026-12-04T04:04:24.000Z",
+   "spread": [
+    {
+     "date": "2026-12-04",
+     "views": 756750
+    },
+    {
+     "date": "2026-12-05",
+     "views": 756750
+    },
+    {
+     "date": "2026-12-06",
+     "views": 800970
+    },
+    {
+     "date": "2026-12-07",
+     "views": 1027360
+    },
+    {
+     "date": "2026-12-08",
+     "views": 1027360
+    },
+    {
+     "date": "2026-12-09",
+     "views": 11512827
+    },
+    {
+     "date": "2026-12-10",
+     "views": 11512827
+    },
+    {
+     "date": "2026-12-11",
+     "views": 11512827
+    },
+    {
+     "date": "2026-12-12",
+     "views": 11512827
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_02a3cb71dd219940307a5941bad8",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DggzNfiq-9V/",
+     "handle": "1hiddenwonderland",
+     "displayName": "KASHIF  KHAN",
+     "followers": 9756,
+     "views": 756750,
+     "likes": 35437,
+     "comments": 160,
+     "shares": null,
+     "multiple": 77.57,
+     "publishedAt": "2026-12-04T04:04:24.000Z",
+     "caption": "This is what Dubai looked like this morning, just in case you were too busy sleeping\n\n#dubai🇦🇪 #explore #dubailife #uae #reelitfeelit",
+     "thumb": "assets/thumbs/cnt_02a3cb71dd219940307a5941bad8.jpg",
+     "avatar": "assets/avatars/prf_eb2999fd03a1cd14a9f65ccf110b.jpg",
+     "duration": 11.84
+    },
+    {
+     "id": "cnt_caccfe14eccfb15ca400ca1885b5",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgujtIZBJ2d/",
+     "handle": "pixtarami",
+     "displayName": "Rami Dibo",
+     "followers": 204883,
+     "views": 10485467,
+     "likes": 491533,
+     "comments": 2268,
+     "shares": null,
+     "multiple": 51.18,
+     "publishedAt": "2026-12-09T12:17:42.000Z",
+     "caption": "THE ICONIC DUBAI SKYLINE, FRAMED INSIDE THE SUN — FROM 85 KM AWAY 🌅\nFor the past three years, I’ve been chasing the Sun, gradually pushing further away with every successful attempt. My previous shot was from 60 km away. This time, I ventured 85 km into the mountains to capture the entire 830-metre Burj Khalifa perfectly framed inside the setting Sun.\nFinding the right position is an adventure in itself. This time, I teamed up with my friend Zohaib and headed into the mountains of Fujairah to chase what seemed like an almost impossible alignment.\n\nTools like @photopills help calculate alignments and explore potential locations, but getting there is another challenge altogether. Remote terrain, difficult access, hours of exploration, heavy equipment, weather and atmospheric clarity all have to come together at just the right moment.\nAfter countless attempts, a few failures and plenty of exploration, everything finally aligned. Watching this unfold right in front of my eyes was an incredible feeling!\nFrom 60 to 85 km. Another milestone, but certainly not the end.\n\nAnd perhaps that’s what I love most about photography. It’s never just about getting the shot. It’s about everything that happens along the way: the exploration, the failures, the unexpected discoveries and the moments that make it all worthwhile.\nBecause it’s never really about the destination. It’s about the journey.\n\n#Dubai #BurjKhalifa #Sunset #UAE #visitfujairah",
+     "thumb": "assets/thumbs/cnt_caccfe14eccfb15ca400ca1885b5.jpg",
+     "avatar": "assets/avatars/prf_d51ecaaa80d30cf8fe183fbb1f3d.jpg",
+     "duration": 12.652
+    },
+    {
+     "id": "cnt_973e60f429d4494cba06d18cb5be",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgp7k5JqJCt/",
+     "handle": "meganjoelleleach",
+     "displayName": "Megan Joelle Leach",
+     "followers": 17406,
+     "views": 226390,
+     "likes": 3949,
+     "comments": 222,
+     "shares": null,
+     "multiple": 13.01,
+     "publishedAt": "2026-12-07T17:12:58.000Z",
+     "caption": "@addressskyview pool views;) \n.\n.\n.\n.\nStunning views and even better vibes :) \n.\n.\n.\nThank you @addressskyview for a fabulous day & eve :) \n.\n.\n.\n.\n.\n.\n.\n.\n.\n#travel #dubai",
+     "thumb": "assets/thumbs/cnt_973e60f429d4494cba06d18cb5be.jpg",
+     "avatar": "assets/avatars/prf_f53d3bdc4687b0417902ac9ccf8e.jpg",
+     "duration": 5.2
+    },
+    {
+     "id": "cnt_82c312ae7f9ea31e733baf405ba0",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgnKGzjKdnD/",
+     "handle": "hello_hibathu",
+     "displayName": "𝗛𝗜𝗕𝗔𝗧𝗛𝗨𝗟𝗟𝗔 𝗜𝗕𝗥𝗔𝗛𝗜𝗠 | DUBAI CONTENT CREATOR",
+     "followers": 13346,
+     "views": 44220,
+     "likes": 2789,
+     "comments": 94,
+     "shares": null,
+     "multiple": 3.31,
+     "publishedAt": "2026-12-06T15:19:59.000Z",
+     "caption": "Touching the clouds in Dubai. ☁️✨\n\nBurj Khalifa, Downtown Dubai, At The Top, Dubai Skyline, Tallest Building in the World, Visit Dubai, UAE\n\ndubai visitdubai mydubai filmmaking cinematic \n\n#dubai #visitdubai #mydubai #filmmaking #cinematic",
+     "thumb": "assets/thumbs/cnt_82c312ae7f9ea31e733baf405ba0.jpg",
+     "avatar": "assets/avatars/prf_1f755d1b2c9b9b7262ccae08bda5.jpg",
+     "duration": 12.133
+    }
+   ]
+  },
+  {
+   "id": "uae-national-day-55",
+   "name": "UAE National Day 55",
+   "category": "home and lifestyle",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Government pages, artists and residents posted greetings, a 100-car UAE flag formation and concert clips for the 55th Eid Al Etihad on 2 December.",
+   "multiple": 31.76,
+   "creators": 8,
+   "totalViews": 4709488,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T18:24:48.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 378000
+    },
+    {
+     "date": "2026-11-29",
+     "views": 378000
+    },
+    {
+     "date": "2026-11-30",
+     "views": 697149
+    },
+    {
+     "date": "2026-12-01",
+     "views": 3188929
+    },
+    {
+     "date": "2026-12-02",
+     "views": 4073529
+    },
+    {
+     "date": "2026-12-03",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-04",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-05",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-06",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-07",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-08",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-09",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-10",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-11",
+     "views": 4709488
+    },
+    {
+     "date": "2026-12-12",
+     "views": 4709488
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_8737537fd4bea3971dcd063b5fd7",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@branddubai/video/7714401714438147348",
+     "handle": "branddubai",
+     "displayName": "Branddubai",
+     "followers": 12429,
+     "views": 1000000,
+     "likes": 61200,
+     "comments": 20,
+     "shares": 62,
+     "multiple": 80.46,
+     "publishedAt": "2026-12-01T18:18:43.000Z",
+     "caption": "نظّم «براند دبي»، الذراع الإبداعي للمكتب الإعلامي لحكومة دبي، هذه الفعالية بالتعاون مع فريق «رابطة الإمارات للسيارات»، ضمن احتفالات دبي بالشهر الوطني وعيد الاتحاد الـ55 وشاركت 100 سيارة في رسم علم الإمارات بألوانها، تعبيرًا عن حبّ الوطن. 🇦🇪 Brand Dubai, the creative arm of the Government of Dubai Media Office, organised the event in collaboration with the Emirates Car Association as part of Dubai’s celebrations for National Month and the 55th Eid Al Etihad. Together, 100 cars formed the UAE flag in a colourful display of national pride. 🇦🇪",
+     "thumb": "assets/thumbs/cnt_8737537fd4bea3971dcd063b5fd7.jpg",
+     "avatar": "assets/avatars/prf_5ae427966f6395ac540f2c481f5c.jpg",
+     "duration": 29
+    },
+    {
+     "id": "cnt_0a74538f08c0869979b8adb21d80",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@branddubai/video/7714633049106861318",
+     "handle": "branddubai",
+     "displayName": "Branddubai",
+     "followers": 12429,
+     "views": 884600,
+     "likes": 24100,
+     "comments": 116,
+     "shares": 106,
+     "multiple": 71.17,
+     "publishedAt": "2026-12-02T09:16:23.000Z",
+     "caption": "كل عام وغلا الإمارات يكبر في قلوبنا.🇦🇪❤️ #EidAlEtihad",
+     "thumb": "assets/thumbs/cnt_0a74538f08c0869979b8adb21d80.jpg",
+     "avatar": "assets/avatars/prf_5ae427966f6395ac540f2c481f5c.jpg",
+     "duration": 23
+    },
+    {
+     "id": "cnt_de40b6c841c7d3c55f2a7580721c",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dge2OLPIhGz/",
+     "handle": "hanadybadow.official",
+     "displayName": "H.B Emirati Doll Designers 🌸",
+     "followers": 7618,
+     "views": 504158,
+     "likes": 5127,
+     "comments": 116,
+     "shares": null,
+     "multiple": 66.18,
+     "publishedAt": "2026-12-03T09:51:13.000Z",
+     "caption": "⁨\tإلى بلادي الحبيبة… إمارات العز والفخر والكرامة❤️🇦🇪🫡\nبمناسبة عيد الاتحاد الـ55، أرفع أسمى آيات التهاني والتبريكات إلى سيدي صاحب السمو الشيخ محمد بن زايد آل نهيان، رئيس الدولة، حفظه الله ورعاه وأدامه عزاً وذخراً لنا، وإلى شيوخنا الكرام، وإلى شعب الإمارات الغالي، سائلةً الله أن يديم على وطننا نعمة الأمن والأمان والعز والرخاء.\nإماراتي الحبيبة، مهما قدّمت لكِ، فلن أوفيكِ حقكِ، ومهما عبّرت عن حبي لكِ، فلن تكفي الكلمات لوصف ما في قلبي من فخر واعتزاز بانتمائي إليكِ.\nمشروعي وفني ودُماي التراثية، جميعها إهداء لكِ يا وطن، وهي جزء بسيط مما أتمنى أن أقدّمه لأرضٍ أعطتنا الكثير. فمن خلال فني أسعى إلى الحفاظ على هويتنا وتراثنا الإماراتي الجميل، ونقله بكل حب وفخر إلى الأجيال القادمة.\nسيظل عطائي لكِ مستمراً ما حييت، وسيظل اسم الإمارات مصدر فخري واعتزازي في كل مكان.\nدام عزّك يا وطن، ودامت رايتك عالية خفّاقة، وحفظ الله سيدي الشيخ محمد بن زايد وجميع شيوخنا، وأطال الله في أعمارهم، وحفظ شعبنا وأرضنا الغالية.\nكل عام وإماراتي أجمل الأوطان، وكل عام وأنا أفخر بأنني ابنة الإمارات. 🇦🇪\n\nبكل الحب والولاء والانتماء،\nهنادي بدو🇦🇪🫡⁩",
+     "thumb": "assets/thumbs/cnt_de40b6c841c7d3c55f2a7580721c.jpg",
+     "avatar": "assets/avatars/prf_e1a7580b9ee609965c10273698db.jpg",
+     "duration": 19.066
+    },
+    {
+     "id": "cnt_da605a19a71545095bf5f5bb7e4a",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@branddubai/video/7714296883623070982",
+     "handle": "branddubai",
+     "displayName": "Branddubai",
+     "followers": 12429,
+     "views": 797400,
+     "likes": 34000,
+     "comments": 119,
+     "shares": 127,
+     "multiple": 64.16,
+     "publishedAt": "2026-12-01T11:31:57.000Z",
+     "caption": "ضمن احتفالات دبي بالشهر الوطني، التي تنظمها «براند دبي»، الذراع الإبداعي للمكتب الإعلامي لحكومة دبي، وبمشاركة الجهات الحكومية وشبه الحكومية والخاصة، تزيّنت شوارع الإمارة ومراكزها التجارية بأعلام دولة الإمارات والزينة الاحتفالية، فيما أضاءت العروض الضوئية والشاشات الرقمية عدداً من أبرز معالم دبي وواجهات مبانيها، في أجواء احتفالية انطلقت في يوم العلم وتستمر حتى عيد الاتحاد الـ55. 🇦🇪 UAE flags lined Dubai’s streets and light displays lit up its iconic landmarks as part of the Dubai’s National Month celebrations organised by Brand Dubai. The celebrations run from Flag Day to the UAE’s 55th Eid Al Etihad. 🇦🇪",
+     "thumb": "assets/thumbs/cnt_da605a19a71545095bf5f5bb7e4a.jpg",
+     "avatar": "assets/avatars/prf_5ae427966f6395ac540f2c481f5c.jpg",
+     "duration": 38
+    },
+    {
+     "id": "cnt_67627d80e2070e764676f70a8c88",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@khorfakkanamphitheatre/video/7713290015228300596",
+     "handle": "khorfakkanamphitheatre",
+     "displayName": "Khorfakkanamphitheatre",
+     "followers": 10868,
+     "views": 378000,
+     "likes": 8805,
+     "comments": 473,
+     "shares": 2466,
+     "multiple": 34.78,
+     "publishedAt": "2026-11-28T18:24:48.000Z",
+     "caption": "كلمة الفنانة نوال قبيل أمسية عيد الاتحاد في مدرج خورفكان #نوال #قيثارة_العرب #عيد_الاتحاد #مدرج_خورفكان",
+     "thumb": "assets/thumbs/cnt_67627d80e2070e764676f70a8c88.jpg",
+     "avatar": "assets/avatars/prf_9b49bd858e2fe178464520e07cbf.jpg",
+     "duration": 32
+    },
+    {
+     "id": "cnt_c6c72334c73b4f0b22428d2cbc8b",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@etihadrail/video/7714342297973853448",
+     "handle": "etihadrail",
+     "displayName": "Etihad Rail",
+     "followers": 21807,
+     "views": 626700,
+     "likes": 7596,
+     "comments": 42,
+     "shares": 243,
+     "multiple": 28.74,
+     "publishedAt": "2026-12-01T14:28:11.000Z",
+     "caption": "55 عاماً من الاتحاد.. حكاية وطن عبر الأجيال | 55 Years of Unity: A Nation’s Story Across Generations",
+     "thumb": "assets/thumbs/cnt_c6c72334c73b4f0b22428d2cbc8b.jpg",
+     "avatar": "assets/avatars/prf_66c08e7634930a531b1fc5cc455f.jpg",
+     "duration": 224
+    },
+    {
+     "id": "cnt_cf8133a5716bf6c9e60d838b0659",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgXsQ1koLyz/",
+     "handle": "anastasia.hairstyle1",
+     "displayName": "Anastasia Hairstyle",
+     "followers": 10198,
+     "views": 219849,
+     "likes": 25856,
+     "comments": 130,
+     "shares": null,
+     "multiple": 21.56,
+     "publishedAt": "2026-11-30T15:10:14.000Z",
+     "caption": "كل عام والإمارات بألف خير ✅🇦🇪 \n#عيد_الاتحاد_الإماراتي #هير_ستايل #hairstyles #مرفقات_عروس #حنة_عروس",
+     "thumb": "assets/thumbs/cnt_cf8133a5716bf6c9e60d838b0659.jpg",
+     "avatar": "assets/avatars/prf_8494c8779bd5ac27d92a3836a42c.jpg",
+     "duration": 33.432
+    },
+    {
+     "id": "cnt_13bd813f900b3956ebd0d2424400",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgeq3tqsEi2/",
+     "handle": "rohinikamaraj",
+     "displayName": "Rohini Kamaraj",
+     "followers": 13099,
+     "views": 131801,
+     "likes": 2653,
+     "comments": 81,
+     "shares": null,
+     "multiple": 10.06,
+     "publishedAt": "2026-12-03T08:12:28.000Z",
+     "caption": "Home #sobhahartlanddubai #sobharealty #home #nationalday \n.\n.\nP.S Home 🏡 🙌🧿",
+     "thumb": "assets/thumbs/cnt_13bd813f900b3956ebd0d2424400.jpg",
+     "avatar": "assets/avatars/prf_c65a3edb24f2827c37c4fe6fa942.jpg",
+     "duration": 10.702
+    },
+    {
+     "id": "cnt_3e3446a41604165638b63428a8ff",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@tonka.uae/video/7713879318329298196",
+     "handle": "tonka.uae",
+     "displayName": "TONKA | تونكا",
+     "followers": 25850,
+     "views": 99300,
+     "likes": 3394,
+     "comments": 24,
+     "shares": 112,
+     "multiple": 3.84,
+     "publishedAt": "2026-11-30T08:31:33.000Z",
+     "caption": "55 عاماً من المجد والعز 🇦🇪 في تونكا، نحتفل بحبّ الدار ونعيش فرحة الاتحاد  معكم.. دام عزّك يا وطن. #العيد_الوطني_الاماراتي #العين #كوفي #coffee #alain ",
+     "thumb": "assets/thumbs/cnt_3e3446a41604165638b63428a8ff.jpg",
+     "avatar": "assets/avatars/prf_01b6eaeaf4abfde437f32ca69230.jpg",
+     "duration": 17
+    },
+    {
+     "id": "cnt_c3e272e06768fe88a144ea0b67c7",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgaQuJco0qe/",
+     "handle": "katsambers.life.in.dxb",
+     "displayName": "KATSAMBER 🇩🇪❤️🇵🇭",
+     "followers": 20157,
+     "views": 67680,
+     "likes": 2499,
+     "comments": 36,
+     "shares": null,
+     "multiple": 3.36,
+     "publishedAt": "2026-12-01T15:08:59.000Z",
+     "caption": "Happy National Day UAE 🇦🇪❤️✨🙏🏽\n\n#mydubai #dubailife #eidaletihad #airshow #home dubai life +971 dubai expat visit dubai Burj Khalifa dubai downtown uae national day United arab Emirates",
+     "thumb": "assets/thumbs/cnt_c3e272e06768fe88a144ea0b67c7.jpg",
+     "avatar": "assets/avatars/prf_c1c595fabb3bd1080349180c0caa.jpg",
+     "duration": 7.637
+    }
+   ]
+  },
+  {
+   "id": "dubai-hairstylists-at-work",
+   "name": "Dubai hairstylists at work",
+   "category": "beauty and fashion",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Dubai salons and stylists post their bobs, blowouts and salon-floor moments under #dubaihairstylist.",
+   "multiple": 21.59,
+   "creators": 4,
+   "totalViews": 2432238,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T10:13:30.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 296546
+    },
+    {
+     "date": "2026-11-29",
+     "views": 354711
+    },
+    {
+     "date": "2026-11-30",
+     "views": 354711
+    },
+    {
+     "date": "2026-12-01",
+     "views": 354711
+    },
+    {
+     "date": "2026-12-02",
+     "views": 354711
+    },
+    {
+     "date": "2026-12-03",
+     "views": 2254711
+    },
+    {
+     "date": "2026-12-04",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-05",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-06",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-07",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-08",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-09",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-10",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-11",
+     "views": 2432238
+    },
+    {
+     "date": "2026-12-12",
+     "views": 2432238
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_846b7488b066b575f69a54102616",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgR9lxFtFyv/",
+     "handle": "manesalondubai",
+     "displayName": "MANE Salon Dubai - Luxury Hair Salon",
+     "followers": 8056,
+     "views": 296546,
+     "likes": 10389,
+     "comments": 319,
+     "shares": null,
+     "multiple": 36.81,
+     "publishedAt": "2026-11-28T10:13:30.000Z",
+     "caption": "Saturday at MANE is a whole mood. 🪩\n\nThe salon’s buzzing, the playlist’s up, and someone’s always one good song away from a dance break. Just a MANE kind of Saturday. 🤍\n\n#dubaihairsalon #dubaihairstylist #trending #funny #salonfunny",
+     "thumb": "assets/thumbs/cnt_846b7488b066b575f69a54102616.jpg",
+     "avatar": "assets/avatars/prf_f6fe5537424c24b213db0eab4b48.jpg",
+     "duration": 50.78
+    },
+    {
+     "id": "cnt_e9af1e04fae9e621942745c0075e",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgiVTmkhrn8/",
+     "handle": "sergey_shtainer",
+     "displayName": "Парикмахер Дубай / Hairdresser Dubai 🇦🇪",
+     "followers": 5256,
+     "views": 177527,
+     "likes": 4492,
+     "comments": 90,
+     "shares": null,
+     "multiple": 33.78,
+     "publishedAt": "2026-12-04T18:24:55.000Z",
+     "caption": "Лучшее каре в Дубае🇦🇪 — уверенность в каждом отражении💯\n@valquiriaoliveir8 💎\n#Каре #BobHaircut #DubaiHairSalon #DubaiHairstylist #HairTransformation",
+     "thumb": "assets/thumbs/cnt_e9af1e04fae9e621942745c0075e.jpg",
+     "avatar": "assets/avatars/prf_851eb0bd3989c4abdf3d6bb400e8.jpg",
+     "duration": 54.216
+    },
+    {
+     "id": "cnt_2188d0725c589639ad60cbedffd1",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@bysharalaurie/video/7714941856282316062",
+     "handle": "bysharalaurie",
+     "displayName": "Miss Shara Laurie. 🐈‍⬛",
+     "followers": 201949,
+     "views": 1900000,
+     "likes": 285200,
+     "comments": 4649,
+     "shares": 8717,
+     "multiple": 9.41,
+     "publishedAt": "2026-12-03T05:14:57.000Z",
+     "caption": "Every time I post this video it goes viral I wonder what’s the science behind it. I mean, I know I smoked her hair but every single time that’s Teaaaa. 😇 Hair from @DhairBoutique  #hair #hairtok #dubaihairstylist #dhairboutique ",
+     "thumb": "assets/thumbs/cnt_2188d0725c589639ad60cbedffd1.jpg",
+     "avatar": "assets/avatars/prf_cf5057acc61a11f524e1b3fb6586.jpg",
+     "duration": 130
+    },
+    {
+     "id": "cnt_df0b43c34bbd0d8aa5fc4d610a3a",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgUl_Uwg44d/",
+     "handle": "mahmoud.elzeblawy",
+     "displayName": "Mahmoud El Zeblawy",
+     "followers": 20710,
+     "views": 58165,
+     "likes": 1703,
+     "comments": 39,
+     "shares": null,
+     "multiple": 2.81,
+     "publishedAt": "2026-11-29T10:20:15.000Z",
+     "caption": "Elegance is in the details.\nCrafted with precision, styled with confidence. ✨ \n.\n.\n.\n#dubai #hair #tiktok #hairstyle #style",
+     "thumb": "assets/thumbs/cnt_df0b43c34bbd0d8aa5fc4d610a3a.jpg",
+     "avatar": "assets/avatars/prf_26f149b8f4d58a89aac00a9cccb3.jpg",
+     "duration": 52.932
+    }
+   ]
+  },
+  {
+   "id": "restaurant-worker-skits",
+   "name": "Restaurant worker skits",
+   "category": "food and drink",
+   "region": "global",
+   "lane": "catching-fire",
+   "whySpreading": "Baristas, bartenders and restaurant crews act out relatable shift moments like panicking managers and the friend discount.",
+   "multiple": 15.16,
+   "creators": 6,
+   "totalViews": 2432101,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-29T08:46:54.000Z",
+   "spread": [
+    {
+     "date": "2026-11-29",
+     "views": 542800
+    },
+    {
+     "date": "2026-11-30",
+     "views": 670000
+    },
+    {
+     "date": "2026-12-01",
+     "views": 780442
+    },
+    {
+     "date": "2026-12-02",
+     "views": 780442
+    },
+    {
+     "date": "2026-12-03",
+     "views": 780442
+    },
+    {
+     "date": "2026-12-04",
+     "views": 780442
+    },
+    {
+     "date": "2026-12-05",
+     "views": 2323922
+    },
+    {
+     "date": "2026-12-06",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-07",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-08",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-09",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-10",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-11",
+     "views": 2432101
+    },
+    {
+     "date": "2026-12-12",
+     "views": 2432101
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_6610c4cf523047c5ae35b59833cc",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@nemoyblog_/video/7715781108591283495",
+     "handle": "nemoyblog_",
+     "displayName": "nemoyblog_",
+     "followers": 20396,
+     "views": 1400000,
+     "likes": 188800,
+     "comments": 446,
+     "shares": 72400,
+     "multiple": 68.64,
+     "publishedAt": "2026-12-05T11:31:27.000Z",
+     "caption": "When work completely destroys you 👨‍🍳 | #forreal #nemoyblog #worklifebalance #cooking #burnout ",
+     "thumb": "assets/thumbs/cnt_6610c4cf523047c5ae35b59833cc.jpg",
+     "avatar": "assets/avatars/prf_ada119fa7507fd715c4bceebabf9.jpg",
+     "duration": 6
+    },
+    {
+     "id": "cnt_9fa1da6e2c3bb1ea802147e520a1",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@steve_gurl/video/7713512161368116487",
+     "handle": "steve_gurl",
+     "displayName": "steve_gurl",
+     "followers": 7971,
+     "views": 542800,
+     "likes": 137600,
+     "comments": 311,
+     "shares": 6845,
+     "multiple": 68.1,
+     "publishedAt": "2026-11-29T08:46:54.000Z",
+     "caption": "Those managers that make everything feel like an emergency like staaappp!! #barista #coffee #baristatok #coffeeshop #cafe ",
+     "thumb": "assets/thumbs/cnt_9fa1da6e2c3bb1ea802147e520a1.jpg",
+     "avatar": "assets/avatars/prf_90bb322badcae2d806df7f20c355.jpg",
+     "duration": 6
+    },
+    {
+     "id": "cnt_93f99ebc3c3f9f2ef409966bb7c2",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@fratelli.stockhol/video/7713963024331115798",
+     "handle": "fratelli.stockhol",
+     "displayName": "Fratelli Stockholm",
+     "followers": 7803,
+     "views": 127200,
+     "likes": 3169,
+     "comments": 4,
+     "shares": 30,
+     "multiple": 16.3,
+     "publishedAt": "2026-11-30T13:56:25.000Z",
+     "caption": "Nytt jobb 😂 #stockholm #restaurant #mallofscandinavia #Food #pasta ",
+     "thumb": "assets/thumbs/cnt_93f99ebc3c3f9f2ef409966bb7c2.jpg",
+     "avatar": "assets/avatars/prf_3df7822eefeba7df6442ad755ca2.jpg",
+     "duration": 44
+    },
+    {
+     "id": "cnt_fb648937f66f25af200e8436d24e",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgna0dFx-5R/",
+     "handle": "fallenoakdistilling",
+     "displayName": "Fallen Oak Distilling",
+     "followers": 7708,
+     "views": 108179,
+     "likes": 1858,
+     "comments": 25,
+     "shares": null,
+     "multiple": 14.03,
+     "publishedAt": "2026-12-06T17:46:37.000Z",
+     "caption": "@mavd0wg is a flight risk😭\n.\n.\n.\n.\n.\n#bartenderlife #bartender #bar #restaurant #foh",
+     "thumb": "assets/thumbs/cnt_fb648937f66f25af200e8436d24e.jpg",
+     "avatar": "assets/avatars/prf_927b29ae633169d0363869f2cc34.jpg",
+     "duration": 31.274
+    },
+    {
+     "id": "cnt_9ab3159b64bbce4ddbef76d14c0e",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgY1EIopBdg/",
+     "handle": "banditotaqueria",
+     "displayName": "Bandito Taqueria",
+     "followers": 9404,
+     "views": 110442,
+     "likes": 4458,
+     "comments": 16,
+     "shares": null,
+     "multiple": 11.74,
+     "publishedAt": "2026-12-01T01:46:03.000Z",
+     "caption": "POV your staff when anything happens at the restaurant 🤣😭 #funny #restaurant #comedy",
+     "thumb": "assets/thumbs/cnt_9ab3159b64bbce4ddbef76d14c0e.jpg",
+     "avatar": "assets/avatars/prf_589aa0824fb9aa0e353b10a58937.jpg",
+     "duration": 10.284
+    },
+    {
+     "id": "cnt_3e8a82bdf0a72d4e430b393cb7a9",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgk4lF2N0NN/",
+     "handle": "therealghall",
+     "displayName": "GRANT HALL",
+     "followers": 13756,
+     "views": 143480,
+     "likes": 8206,
+     "comments": 171,
+     "shares": null,
+     "multiple": 10.43,
+     "publishedAt": "2026-12-05T18:07:16.000Z",
+     "caption": "“The friend discount” always finds a way 😂 \n\n#coffee #coffeshop #funny #comedy #viralreels",
+     "thumb": "assets/thumbs/cnt_3e8a82bdf0a72d4e430b393cb7a9.jpg",
+     "avatar": "assets/avatars/prf_8ff7b05749c8c16a8020752b341d.jpg",
+     "duration": 30.465
+    }
+   ]
+  },
+  {
+   "id": "hyrox-race-day",
+   "name": "HYROX race day stories",
+   "category": "fitness and wellness",
+   "region": "global",
+   "lane": "catching-fire",
+   "whySpreading": "Racers are posting their finish times, relay partners and first-timer stories from HYROX events in Utrecht, Nashville and the UK.",
+   "multiple": 13.38,
+   "creators": 7,
+   "totalViews": 1524730,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T13:14:40.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 112100
+    },
+    {
+     "date": "2026-11-29",
+     "views": 112100
+    },
+    {
+     "date": "2026-11-30",
+     "views": 169819
+    },
+    {
+     "date": "2026-12-01",
+     "views": 169819
+    },
+    {
+     "date": "2026-12-02",
+     "views": 270551
+    },
+    {
+     "date": "2026-12-03",
+     "views": 1179007
+    },
+    {
+     "date": "2026-12-04",
+     "views": 1179007
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1298711
+    },
+    {
+     "date": "2026-12-06",
+     "views": 1298711
+    },
+    {
+     "date": "2026-12-07",
+     "views": 1298711
+    },
+    {
+     "date": "2026-12-08",
+     "views": 1524730
+    },
+    {
+     "date": "2026-12-09",
+     "views": 1524730
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1524730
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1524730
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1524730
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_d2ccae17b359a70bfb4dd27c5709",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgfg3JGTyYc/",
+     "handle": "gymbaddiesg",
+     "displayName": "Maryam Rahman",
+     "followers": 6319,
+     "views": 786174,
+     "likes": 52310,
+     "comments": 1086,
+     "shares": null,
+     "multiple": 124.41,
+     "publishedAt": "2026-12-03T16:04:02.000Z",
+     "caption": "HYROX at 73? But what if she can? 🥹\n\nFrom leisurely cycling on a stationary bike, assisted step-ups and struggling with 4kg farmer’s carries to crossing the HYROX finish line at 73.\n\nThere were no shortcuts. Just months of showing up, trusting the process, embracing discomfort and getting a little stronger each day.\n\nAs her coach, I’m beyond proud of her progress. But as her daughter, I’m even prouder of her courage to try something that many would have deemed impossible at her age.\n\nI never needed her to be the fastest or the strongest. I just wanted her to discover what she was still capable of.\n\nAnd that finisher’s patch? It represents so much more than completing a race. It represents every little victory along the way.\n\nMay Cik Rose be a reminder that growing older doesn’t mean you have to stop dreaming, challenging yourself or discovering new versions of yourself.\n\nYou don’t have to be fit to start.\nYou don’t have to be young to dream.\nAnd you’ll never know what you’re capable of if you never give yourself a chance to try.\n\n73 years young. A HYROX finisher. My mother. My biggest inspiration. ❤️\n\n#GymBaddieSG #CikRose #HYROX #nenekbaddie #StrongAtAnyAge",
+     "thumb": "assets/thumbs/cnt_d2ccae17b359a70bfb4dd27c5709.jpg",
+     "avatar": "assets/avatars/prf_35a778baebd665e4d60dca2f9da4.jpg",
+     "duration": 26.376
+    },
+    {
+     "id": "cnt_fa42c9d5303e852141d1ede6d466",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgsrdWouNIu/",
+     "handle": "tenthrivestoday",
+     "displayName": "Ten Takeda",
+     "followers": 7250,
+     "views": 226019,
+     "likes": 7367,
+     "comments": 36,
+     "shares": null,
+     "multiple": 31.18,
+     "publishedAt": "2026-12-08T18:46:04.000Z",
+     "caption": "this was my early christmas gift to my co-founder. \n\nhe had been talking about doing one but was never ready to book so i did it for him instead. \n\nzero training, no strategy, just two guys holding to dear life. not recommended.\n\nhonestly when i saw him push the sleds at the warm up zone i geniuely thought it was game over.\n\nregardless very proud of him with his pro debut 🔥\n\nwarning: do not attempt if you want to maintain a great relationship with your business partners \n\n#hyrox #hyroxlondon #london #startup #bromance",
+     "thumb": "assets/thumbs/cnt_fa42c9d5303e852141d1ede6d466.jpg",
+     "avatar": "assets/avatars/prf_edd8043741cbf952b8f0988739bf.jpg",
+     "duration": 46.066
+    },
+    {
+     "id": "cnt_58ad0dadbec768873a1096e0cf95",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DglM5LvN10_/",
+     "handle": "franrizaphoto",
+     "displayName": "Fran Zamudio | Fitness & Wellness Media",
+     "followers": 6121,
+     "views": 119704,
+     "likes": 3261,
+     "comments": 20,
+     "shares": null,
+     "multiple": 19.56,
+     "publishedAt": "2026-12-05T21:08:58.000Z",
+     "caption": "How long do you think I could keep up with @huntthesheriff and @roxmaxxing on the track? 👀\n\n#hyrox #hyroxworld #hyroxuk #running",
+     "thumb": "assets/thumbs/cnt_58ad0dadbec768873a1096e0cf95.jpg",
+     "avatar": "assets/avatars/prf_271c1590d8cbfa2e1f7b86186e7d.jpg",
+     "duration": 8.404
+    },
+    {
+     "id": "cnt_294b9861d8227dd39454f4ba6cd4",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgdGl6EsX9E/",
+     "handle": "kevinociepka",
+     "displayName": "Kevin Ociepka",
+     "followers": 7528,
+     "views": 100732,
+     "likes": 2151,
+     "comments": 44,
+     "shares": null,
+     "multiple": 13.38,
+     "publishedAt": "2026-12-02T17:38:47.000Z",
+     "caption": "This 2 seconds are haunting me 🫠😂 man kann mir aber nicht vorwerfen, dass ich keinen Schlusssprint gesetzt hab 😂\nNächstes mal fällt die sub60, dafür sorge ich ⚡️ \n\n🎥 @dma.visuals_ \n\n#hyrox #hyroxworld #hyroxtraining #hyroxworkout #sprint",
+     "thumb": "assets/thumbs/cnt_294b9861d8227dd39454f4ba6cd4.jpg",
+     "avatar": "assets/avatars/prf_50a6eec7eb15d6f966b55a383b10.jpg",
+     "duration": 13.52
+    },
+    {
+     "id": "cnt_0e339553b100d5d3bf726260db75",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@sophie.vlies/video/7713210102341307687",
+     "handle": "sophie.vlies",
+     "displayName": "sophie.vlies",
+     "followers": 9656,
+     "views": 112100,
+     "likes": 4120,
+     "comments": 8,
+     "shares": 28,
+     "multiple": 11.61,
+     "publishedAt": "2026-11-28T13:14:40.000Z",
+     "caption": "@Myron Koops was my pacer on the run, I was hers on the lunges. 🤝🏼 #raceday #hyrox #race #hyroxrelay #hyroxutrecht",
+     "thumb": "assets/thumbs/cnt_0e339553b100d5d3bf726260db75.jpg",
+     "avatar": "assets/avatars/prf_63b9f7ceed6a7720fd3fc49b8e5b.jpg",
+     "duration": 23
+    },
+    {
+     "id": "cnt_b6675a150d60efa2973610b48a91",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgYkTNXTJsS/",
+     "handle": "perrault22",
+     "displayName": "Steph Perrault | Hyrox Coach",
+     "followers": 5489,
+     "views": 57719,
+     "likes": 2201,
+     "comments": 59,
+     "shares": null,
+     "multiple": 10.52,
+     "publishedAt": "2026-11-30T23:20:03.000Z",
+     "caption": "1:12 in the men’s adaptive category 🏆\n \nOne year together. One year of hard training, pushing past every boundary we thought we had… and the clock tells the story: 1:38 → 1:26 → 1:12.\n \nNone of this happens alone. Thank you to @onyxcentralbuilding for giving us the space to train and grow. Thank you to everyone who has run alongside Eric and helped him get here. He’s currently ranked 2nd in the world in the adaptive, visually impaired category and that means so much more than you can imagine, because only the top 3 worldwide earn a spot at World Champs. This is his dream. This is his year. \n \nEric, I’m so proud to be your coach, your friend, and your guide runner through it all. Proud doesn’t even cover it. Inspired beyond words. You really can do anything. 🙌 \n\n#visiallyimpaired #inclusion #adaptive #hyrox",
+     "thumb": "assets/thumbs/cnt_b6675a150d60efa2973610b48a91.jpg",
+     "avatar": "assets/avatars/prf_9752e6b2e649ad6a2178ee6aae35.jpg",
+     "duration": 24.913
+    },
+    {
+     "id": "cnt_e606ef07f6cbfe5f40ea425b1f8a",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgezilxx2uI/",
+     "handle": "hyresult",
+     "displayName": "HYRESULT",
+     "followers": 13557,
+     "views": 122282,
+     "likes": 2880,
+     "comments": 80,
+     "shares": null,
+     "multiple": 9.02,
+     "publishedAt": "2026-12-03T09:29:45.000Z",
+     "caption": "🔥 HYROX Nashville 🇺🇸\n\nLet everyone know about your upcoming race and we promise the community is gonna hype you UP 🚀\n\n#hyrox #hyroxworld #hyroxtraining #hyroxnashville2026 #hyroxusa",
+     "thumb": "assets/thumbs/cnt_e606ef07f6cbfe5f40ea425b1f8a.jpg",
+     "avatar": "assets/avatars/prf_caffcc82a05d6819d85093cdcb4a.jpg",
+     "duration": 63.016
+    }
+   ]
+  },
+  {
+   "id": "ground-beef-dinners",
+   "name": "Ground beef dinner recipes",
+   "category": "food and drink",
+   "region": "global",
+   "lane": "catching-fire",
+   "whySpreading": "Home cooks post full ingredient lists for quick dinners built on ground beef, from Salisbury steak to loaded tots and a curry broth bowl.",
+   "multiple": 10.94,
+   "creators": 3,
+   "totalViews": 332078,
+   "platforms": [
+    "instagram"
+   ],
+   "firstSeen": "2026-11-28T02:53:47.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 104621
+    },
+    {
+     "date": "2026-11-29",
+     "views": 104621
+    },
+    {
+     "date": "2026-11-30",
+     "views": 104621
+    },
+    {
+     "date": "2026-12-01",
+     "views": 242184
+    },
+    {
+     "date": "2026-12-02",
+     "views": 242184
+    },
+    {
+     "date": "2026-12-03",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-04",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-05",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-06",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-07",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-08",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-09",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-10",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-11",
+     "views": 332078
+    },
+    {
+     "date": "2026-12-12",
+     "views": 332078
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_8098dd36dfa39fd59e4bc15e3f48",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgYqfZFIFBW/",
+     "handle": "smileyrecipes",
+     "displayName": "A & H",
+     "followers": 11367,
+     "views": 137563,
+     "likes": 1837,
+     "comments": 9,
+     "shares": null,
+     "multiple": 12.1,
+     "publishedAt": "2026-12-01T00:13:15.000Z",
+     "caption": "🥔🍔 In-n-out Burger Loaded Tots 🍔🥔\n\nIngredients:\n10 oz frozen tater tots\nBeef:\n1 lb ground beef\n1 tsp garlic powder\n1 tsp onion powder\n1 tbsp yellow mustard\nSalt & pepper to taste\nCaramelized onions:\n2 tbsp olive oil \n1 small onion - diced\nPinch salt\nBurger sauce:\n1/4 cup mayo \n1 tbsp ketchup\n1 tbsp sweet relish\n1 tsp white vinegar\nToppings:\n4 American cheese slices\n3/4 cup shredded lettuce\nDill pickle chips\n\nInstructions:\n1. Burger sauce: Stir all sauce ingredients together & set aside. \n2. Tots: Cook tater tots according to package instructions. You’ll want to make them a extra crispy to prevent sogginess.\n3. Cook beef: Heat an oiled skillet over medium heat. Add ground beef & cook until browned. Stir in garlic powder, onion powder, mustard, salt, & pepper.\n4. Caramelized onions: Heat olive oil in a pan over medium. Add onions & a pinch of salt. Cook until soft & brown.\n5. Cheese: Preheat oven to 350°F. Lay your tots on a small baking sheet or dish. Place the cheese slices on top & bake until cheese is melty.\n6. Assembly: Sprinkle on some shredded lettuce. Add ground beef, followed by a few spoonfuls of burger sauce. Spoon on the caramelized onions, then top it off with pickle chips.\n\nEnjoy!\n.\n.\n.\n#tatertots #loadedtots #innoutburger #foodie #easyrecipes",
+     "thumb": "assets/thumbs/cnt_8098dd36dfa39fd59e4bc15e3f48.jpg",
+     "avatar": "assets/avatars/prf_ecf27269160150c98ba208f879b8.jpg",
+     "duration": 13.35
+    },
+    {
+     "id": "cnt_7a91a3b3bb2f544200d371860ead",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgROQIBxWXd/",
+     "handle": "qb_protecta",
+     "displayName": "Ryan K Hunter",
+     "followers": 9566,
+     "views": 104621,
+     "likes": 1152,
+     "comments": 37,
+     "shares": null,
+     "multiple": 10.94,
+     "publishedAt": "2026-11-28T02:53:47.000Z",
+     "caption": "The best way to eat ground beef in my opinion⬇️\n.\nSalisbury Steak Ingredients:\n.\nSteaks⬇️\n.\n2 lb ground beef\n3/4 cup panko breadcrumbs\n1/2 cup milk\n1/2 cup fresh parsley\n1 large egg\n1/2 onion, finely diced & caramelized\n1 tbsp W sauce\n1-2 tbsp ketchup\n1 tsp Dijon mustard\nSalt & pepper\n.\nOnion & mushroom sauce⬇️\n.\n6-8oz mushrooms, cleaned & thinly sliced\n1/2 onion, thinly sliced\n2 tbsp oil\n2 tbsp butter\n4 cloves garlic, minced\n1/2 tsp dried thyme\n2 tbsp flour\n2 1/2 cups beef stock\n1-2 tsp W sauce \n1 tsp Dijon\nSalt & pepper\n.\nMethod\n.\n1. Soak panko in milk & mix thoroughly. Let stand for 5-10 minutes. Combine all the ingredients listed above for the Salisbury steak in a large bowl. Mix until just combined but do not over-mix. Divide into 6-8 equal portions depending on how big you want them. \n2. Shape into oval patties and place on a parchment-lined baking sheet. Refrigerate 15-20 minutes before cooking. \n3. Heat oil in a large pan over medium-high heat for 3-4 minutes. Brown on both sides for 3-4 minutes. Don’t cook all the way through - just building color + flavor. Set patties aside.\n4. Sauté mushrooms for 3-4 minutes before seasoning with salt. Continue cooking for 3-4 more minutes. Remove mushrooms and set aside. Reduce heat to medium and add your butter and onions. Caramelize for about 10 minutes. Add garlic and thyme, cooking for another 90 seconds. \n5. Return your mushrooms and add in your flour. Cook for 2 minutes while constantly mixing. Add in your beef stock in stages, allowing the flour to absorb the liquid. Add Dijon, W sauce, salt, and pepper. Mix and return the patties. Bring to a gentle simmer, cover partially, and cook another 10-15 minutes. \n6. Cool 5 minutes before serving over mashed potatoes & green beans!\n.\n#salisburysteak #easydinners #fyp #onepandinner #cooking",
+     "thumb": "assets/thumbs/cnt_7a91a3b3bb2f544200d371860ead.jpg",
+     "avatar": "assets/avatars/prf_a2d42a5b33306cabd5c651b66509.jpg",
+     "duration": 49.34
+    },
+    {
+     "id": "cnt_61ce355ed93ab4dfd6ba11f89be5",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgfqwbhTuAP/",
+     "handle": "hagee.eats",
+     "displayName": "hagee.eats",
+     "followers": 8946,
+     "views": 89894,
+     "likes": 2858,
+     "comments": 3,
+     "shares": null,
+     "multiple": 10.05,
+     "publishedAt": "2026-12-03T17:30:40.000Z",
+     "caption": "Tonight’s dinner was this cozy beef curry broth bowl, and it came together in under 45 minutes! 🥣❤️\n\nFor the beef\n\n1 tbsp olive oil\n2 lbs ground beef (or chicken, pork, or turkey)\n4 cloves garlic, minced\n4 green onions, sliced\n1 tbsp fresh ginger, minced\n1 tsp salt\n½ tsp black pepper\n1 tsp onion powder\n1 tsp garlic powder\n2 tbsp soy sauce\n1–2 tbsp chili crisp (optional)\n\nFor the curry broth\n\n3–4 tbsp red Thai curry paste\n2 cans coconut milk (13.5 oz each)\n2 cups beef broth\n2 tbsp soy sauce\n1 tbsp fish sauce\n1 tsp sesame oil\n\nFor serving\n\nCooked rice\nSteamed broccoli or baby bok choy\nGreen onions, sesame seeds, chili crisp and lime for garnish\n\nInstructions\n\nBrown the ground beef in olive oil. Add garlic, ginger, seasonings, soy sauce, chili crisp and green onions. Cook through and set aside.\n\nIn the same pot, sauté the curry paste for 1 minute. Add coconut milk, beef broth, soy sauce, fish sauce and sesame oil. Simmer for 5–10 minutes.\n\nAdd rice to bowls, top with beef and steamed vegetables, then pour the curry broth over everything.\n\nFinish with green onions, sesame seeds, chili crisp and a squeeze of lime. Enjoy!\n\n#soup #easyrecipe #cooking #fyp #asmr",
+     "thumb": "assets/thumbs/cnt_61ce355ed93ab4dfd6ba11f89be5.jpg",
+     "avatar": "assets/avatars/prf_15d1915326cffa85e97259175bb5.jpg",
+     "duration": 51.2
+    }
+   ]
+  },
+  {
+   "id": "makeup-therapy-routines",
+   "name": "Makeup therapy routines",
+   "category": "beauty and fashion",
+   "region": "global",
+   "lane": "catching-fire",
+   "whySpreading": "Creators call doing their makeup their favourite form of therapy and list every product they used in the caption.",
+   "multiple": 10.82,
+   "creators": 3,
+   "totalViews": 1464891,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-29T18:27:58.000Z",
+   "spread": [
+    {
+     "date": "2026-11-29",
+     "views": 1300000
+    },
+    {
+     "date": "2026-11-30",
+     "views": 1300000
+    },
+    {
+     "date": "2026-12-01",
+     "views": 1378412
+    },
+    {
+     "date": "2026-12-02",
+     "views": 1378412
+    },
+    {
+     "date": "2026-12-03",
+     "views": 1378412
+    },
+    {
+     "date": "2026-12-04",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-06",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-07",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-08",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-09",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1464891
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1464891
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_abc051cfa8bf032211e1a0f8bd0a",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgabJ_Dh4sm/",
+     "handle": "beautyxkd",
+     "displayName": "KD | TENNESSEE MAKEUP ARTIST",
+     "followers": 7160,
+     "views": 78412,
+     "likes": 9243,
+     "comments": 186,
+     "shares": null,
+     "multiple": 10.95,
+     "publishedAt": "2026-12-01T16:47:47.000Z",
+     "caption": "my fav form of therapy \n\nproduct list\n@nyxcosmetics Crazy Lift Brow Glue\n@povbeauty Drench It\n@hardcandylife Glow On Lock \n@fentybeauty Pro Filt’r shade 296N\n@hauslabs Bronzing Veil shade Dune\n@rhode Pocket Blush shade Toasted Teddy\n@toofaced Born This Way shade Marshmallow\n@hudabeauty Easy Bake shade Sugar Cookie\n@milanicosmetics Baked Finishing Powder 150\n@yslbeauty Hyper Bronze shade 3 + Make Me Blush shade 84\n@morphebrushes Cloudlight shade Whirl\n@rarebeauty Highlight shade Enlighten \n@patricktabeauty Illusion Duo “In your dreams”\n@lorealparis Faux Brow shade Mahogany \n@makeupforever 24/7 Pencil shade Absolute Forest\n@kisslashes “Matte Velvet”\n@makeupbymario Travis lip pencil\n@natashadenona “Vanilla Swirl” lipstick\n@shopjadedcosmetics Gloss in Toxic\n@onesize Powder Melt \n@juviasplace Ready.Set.Sealed \n\n#makeup #glam #makeupartist #makeupinspiration #makeuptherapy",
+     "thumb": "assets/thumbs/cnt_abc051cfa8bf032211e1a0f8bd0a.jpg",
+     "avatar": "assets/avatars/prf_761b0f4f973f42caf4c73fc1f72e.jpg",
+     "duration": 74.604
+    },
+    {
+     "id": "cnt_2fe85dcdb265f90a9451834373a6",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgg8_KFOHDX/",
+     "handle": "abbytey_",
+     "displayName": "abby",
+     "followers": 7991,
+     "views": 86479,
+     "likes": 1462,
+     "comments": 15,
+     "shares": null,
+     "multiple": 10.82,
+     "publishedAt": "2026-12-04T05:28:33.000Z",
+     "caption": "Just therapeutic ‼️ @morphebrushes @milanicosmetics \n\n#blendingbrush #blend #makeup",
+     "thumb": "assets/thumbs/cnt_2fe85dcdb265f90a9451834373a6.jpg",
+     "avatar": "assets/avatars/prf_c9f9e22c6e5d2c466a798ad20f95.jpg",
+     "duration": 15.439
+    },
+    {
+     "id": "cnt_f53cc6d73a5e1aabfb88b49a3d77",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@margo.mdl/video/7713661902114639112",
+     "handle": "margo.mdl",
+     "displayName": "margo.mdl",
+     "followers": 285262,
+     "views": 1300000,
+     "likes": 57300,
+     "comments": 277,
+     "shares": 2597,
+     "multiple": 4.56,
+     "publishedAt": "2026-11-29T18:27:58.000Z",
+     "caption": "makeup therapy💘 products: foundation: @NYX Cosmetics Arabia  lip stain: @APRILSKIN  concealer: @relouis.by  cream blush: @sensulu.official  bronzer: @Catrice Cosmetics  powder: @SHEGLAM glitter: @Fenty Beauty  mascara: @urban decay  setting spray: @Charlotte Tilbury  #makeup #makeupasmr #makeuptutorial",
+     "thumb": "assets/thumbs/cnt_f53cc6d73a5e1aabfb88b49a3d77.jpg",
+     "avatar": "assets/avatars/prf_fb127416ae38cb9ab67380e7e444.jpg",
+     "duration": 46
+    }
+   ]
+  },
+  {
+   "id": "uae-outdoor-evening-escapes",
+   "name": "Outdoor evening escapes",
+   "category": "places and travel",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Creators recommend outdoor places for cooler evenings, like beach camping and BBQ at Faqait Beach, stargazing on the beach and Al Marmoom Oasis.",
+   "multiple": 9.91,
+   "creators": 4,
+   "totalViews": 1026843,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T12:34:50.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 32116
+    },
+    {
+     "date": "2026-11-29",
+     "views": 32116
+    },
+    {
+     "date": "2026-11-30",
+     "views": 32116
+    },
+    {
+     "date": "2026-12-01",
+     "views": 32116
+    },
+    {
+     "date": "2026-12-02",
+     "views": 32116
+    },
+    {
+     "date": "2026-12-03",
+     "views": 249116
+    },
+    {
+     "date": "2026-12-04",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-06",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-07",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-08",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-09",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1026843
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1026843
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_6abb342e897e5f201ce6e8609b00",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@almaythh/video/7715533137102540038",
+     "handle": "almaythh",
+     "displayName": "mai",
+     "followers": 39953,
+     "views": 642700,
+     "likes": 134600,
+     "comments": 316,
+     "shares": 16500,
+     "multiple": 16.09,
+     "publishedAt": "2026-12-04T19:29:14.000Z",
+     "caption": "ive always loved stars 🌟  #stars #stargazing #nightsky #night #beach ",
+     "thumb": "assets/thumbs/cnt_6abb342e897e5f201ce6e8609b00.jpg",
+     "avatar": "assets/avatars/prf_d0090b1a6c39a78fb72946ce996c.jpg",
+     "duration": 11
+    },
+    {
+     "id": "cnt_0edbba57f81a23e0ca86d9d5481c",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@rizwanmasood136/video/7715084734488923412",
+     "handle": "rizwanmasood136",
+     "displayName": "Rizwan Masood",
+     "followers": 15972,
+     "views": 217000,
+     "likes": 5139,
+     "comments": 193,
+     "shares": 2332,
+     "multiple": 13.59,
+     "publishedAt": "2026-12-03T14:29:10.000Z",
+     "caption": "Looking for the perfect night getaway? 🌊🏕️ Faqait Beach, Fujairah is a great option! Enjoy beachside BBQ, camping under the stars, beautiful sea views, and an unforgettable night with friends and family. 🔥🌴 Pack your BBQ stuff, bring your friends, and enjoy the beach vibes! Must visit! ❤️ #sharjah #beach #camping #viral #fypシ゚viral @Ubaid Raza @Dawood Rajpoot @RanaAurang Zaib Khan ",
+     "thumb": "assets/thumbs/cnt_0edbba57f81a23e0ca86d9d5481c.jpg",
+     "avatar": "assets/avatars/prf_f67de1cef4ec1f7071a0b8c5f15b.jpg",
+     "duration": 39
+    },
+    {
+     "id": "cnt_b3e08ab1356d80f6cd360c9872e9",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgh0Q-Furhe/",
+     "handle": "almarmoom.ae",
+     "displayName": "Al Marmoom Oasis واحة المرموم",
+     "followers": 21689,
+     "views": 135027,
+     "likes": 1582,
+     "comments": 30,
+     "shares": null,
+     "multiple": 6.23,
+     "publishedAt": "2026-12-04T13:35:18.000Z",
+     "caption": "Your perfect evening escape — coffee, Arabian horses, and the beauty of an Oasis in the middle of the desert . Welcome to Al Marmoom Oasis !!\n\n#cafe #dubai #visitdubai #desert #arabianhorse",
+     "thumb": "assets/thumbs/cnt_b3e08ab1356d80f6cd360c9872e9.jpg",
+     "avatar": "assets/avatars/prf_108bf95dfcff536441d585434f51.jpg",
+     "duration": 27.833
+    },
+    {
+     "id": "cnt_40eabf887d88918237fd53506eff",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgSQ-dgM7te/",
+     "handle": "timavisual",
+     "displayName": "Fatima | Photographer & Travel Creator",
+     "followers": 15232,
+     "views": 32116,
+     "likes": 1914,
+     "comments": 16,
+     "shares": null,
+     "multiple": 2.11,
+     "publishedAt": "2026-11-28T12:34:50.000Z",
+     "caption": "just a casual winter evening in uae 🎆\n #uae #dubaiwinter #visitdubai #dubailife #fireworkshow",
+     "thumb": "assets/thumbs/cnt_40eabf887d88918237fd53506eff.jpg",
+     "avatar": "assets/avatars/prf_c9493829f0490765d415a05a5c1b.jpg",
+     "duration": 10.842
+    }
+   ]
+  },
+  {
+   "id": "adventure-motorbike-trips",
+   "name": "Adventure motorbike trips",
+   "category": "places and travel",
+   "region": "global",
+   "lane": "catching-fire",
+   "whySpreading": "Riders share off-road trips on adventure bikes through Ladakh, the Victorian high country and on the Ducati DesertX.",
+   "multiple": 8.55,
+   "creators": 3,
+   "totalViews": 283833,
+   "platforms": [
+    "instagram"
+   ],
+   "firstSeen": "2026-11-28T05:53:54.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 62602
+    },
+    {
+     "date": "2026-11-29",
+     "views": 62602
+    },
+    {
+     "date": "2026-11-30",
+     "views": 62602
+    },
+    {
+     "date": "2026-12-01",
+     "views": 62602
+    },
+    {
+     "date": "2026-12-02",
+     "views": 62602
+    },
+    {
+     "date": "2026-12-03",
+     "views": 173028
+    },
+    {
+     "date": "2026-12-04",
+     "views": 173028
+    },
+    {
+     "date": "2026-12-05",
+     "views": 173028
+    },
+    {
+     "date": "2026-12-06",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-07",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-08",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-09",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-10",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-11",
+     "views": 283833
+    },
+    {
+     "date": "2026-12-12",
+     "views": 283833
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_d5589dd35427d750d7d3dd9abade",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgfpF1LNaH8/",
+     "handle": "mariachiarafrey",
+     "displayName": "Maria Frey | Enduro & Trial",
+     "followers": 11617,
+     "views": 110426,
+     "likes": 1938,
+     "comments": 74,
+     "shares": null,
+     "multiple": 9.51,
+     "publishedAt": "2026-12-03T17:22:13.000Z",
+     "caption": "…that doesn’t stop you from riding the Ducati DesertX ❤️\n\n#Ducati #DesertX #Adventure #Trail #motogirl",
+     "thumb": "assets/thumbs/cnt_d5589dd35427d750d7d3dd9abade.jpg",
+     "avatar": "assets/avatars/prf_dfe59ebdcff2c217d2babe9820a6.jpg",
+     "duration": 20.872
+    },
+    {
+     "id": "cnt_9bc512a6b1bde52c32908ffccef4",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgRi4oZxxpD/",
+     "handle": "korey_mcmahon153",
+     "displayName": "Korey McMahon",
+     "followers": 7325,
+     "views": 62602,
+     "likes": 2152,
+     "comments": 7,
+     "shares": null,
+     "multiple": 8.55,
+     "publishedAt": "2026-11-28T05:53:54.000Z",
+     "caption": "Victorian high country and adventure bikes are a must 🙌🏽🇦🇺\n@ktm.australia @leattmoto_aus @giantloopmoto \n\n#adventurebike #vichighcountry #moto #travel",
+     "thumb": "assets/thumbs/cnt_9bc512a6b1bde52c32908ffccef4.jpg",
+     "avatar": "assets/avatars/prf_914ce000b15550022f4354ba0174.jpg",
+     "duration": 18.066
+    },
+    {
+     "id": "cnt_9a0d9d5c86985addffd2db8c1fdd",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgmH9mrzbDy/",
+     "handle": "sachinn_9",
+     "displayName": "Sachin Gupta 🇮🇳 | Travel & Lifestyle",
+     "followers": 14127,
+     "views": 110805,
+     "likes": 9688,
+     "comments": 23,
+     "shares": null,
+     "multiple": 7.84,
+     "publishedAt": "2026-12-06T05:40:58.000Z",
+     "caption": "Ladakh is a movie 🎬🫶🏻😍\n\n#ladakh #ladakhbiketrip #ladakhdiaries #travel #ladakhtourism",
+     "thumb": "assets/thumbs/cnt_9a0d9d5c86985addffd2db8c1fdd.jpg",
+     "avatar": "assets/avatars/prf_13373a129c6919a6ce765e2fceba.jpg",
+     "duration": 16.181
+    }
+   ]
+  },
+  {
+   "id": "uae-wedding-looks",
+   "name": "UAE wedding looks",
+   "category": "beauty and fashion",
+   "region": "UAE",
+   "lane": "everywhere",
+   "whySpreading": "Makeup artists and brides share bridal makeup, the look for the groom's mother and favourite wedding-day looks.",
+   "multiple": 3.38,
+   "creators": 3,
+   "totalViews": 539914,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-12-01T16:38:17.000Z",
+   "spread": [
+    {
+     "date": "2026-12-01",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-02",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-03",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-04",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-05",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-06",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-07",
+     "views": 316731
+    },
+    {
+     "date": "2026-12-08",
+     "views": 475631
+    },
+    {
+     "date": "2026-12-09",
+     "views": 475631
+    },
+    {
+     "date": "2026-12-10",
+     "views": 539914
+    },
+    {
+     "date": "2026-12-11",
+     "views": 539914
+    },
+    {
+     "date": "2026-12-12",
+     "views": 539914
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_9715b60c8fa663cccd10b83d8c79",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@bella.tfp/video/7716925724573175062",
+     "handle": "bella.tfp",
+     "displayName": "bella.tfp",
+     "followers": 6107,
+     "views": 158900,
+     "likes": 45600,
+     "comments": 176,
+     "shares": 2400,
+     "multiple": 26.02,
+     "publishedAt": "2026-12-08T13:33:14.000Z",
+     "caption": "I'll never get over my wedding looks✨  @WEDDING CONTENT CREATOR 💍📷 ",
+     "thumb": "assets/thumbs/cnt_9715b60c8fa663cccd10b83d8c79.jpg",
+     "avatar": "assets/avatars/prf_7487a5348cf5566b0c8c9453625b.jpg",
+     "duration": 23
+    },
+    {
+     "id": "cnt_40c551f38e11f89a81ce5f6a0752",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgaaz9SRjRF/",
+     "handle": "ramitrizk",
+     "displayName": "Rami rizk | رامي رزق",
+     "followers": 93800,
+     "views": 316731,
+     "likes": 3486,
+     "comments": 80,
+     "shares": null,
+     "multiple": 3.38,
+     "publishedAt": "2026-12-01T16:38:17.000Z",
+     "caption": "⁨\t⁨\tفي أحلى من إم هالعريس 🤍\n‪‪@amalcooks_‬‬ \n\nHai‪@nebras.troudi‬di \n\n#makeupartist #explore #dubai🇦🇪⁩ #makeup #uae🇦🇪⁩",
+     "thumb": "assets/thumbs/cnt_40c551f38e11f89a81ce5f6a0752.jpg",
+     "avatar": "assets/avatars/prf_8b53369f3d91b8734c95d5785ad7.jpg",
+     "duration": 28.399
+    },
+    {
+     "id": "cnt_c0af7f25a43b115533f320428902",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/Dgxl5-UNu9m/",
+     "handle": "maramii_artist",
+     "displayName": "Maram Makeup Artist",
+     "followers": 25633,
+     "views": 64283,
+     "likes": 1752,
+     "comments": 24,
+     "shares": null,
+     "multiple": 2.51,
+     "publishedAt": "2026-12-10T16:34:00.000Z",
+     "caption": "Elegance in Every Detail🤍\nعدسات jota drama من @roma_opticals \nتصوير فون بدون فلتر او تعديل\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#makeup #makeupartist #uae #dubai #bridalmakeup",
+     "thumb": "assets/thumbs/cnt_c0af7f25a43b115533f320428902.jpg",
+     "avatar": "assets/avatars/prf_0bdef0634208979b080fa520bb7a.jpg",
+     "duration": 7.591
+    }
+   ]
+  },
+  {
+   "id": "hyrox-dubai-race-weekend",
+   "name": "HYROX Dubai race weekend",
+   "category": "fitness and wellness",
+   "region": "UAE",
+   "lane": "catching-fire",
+   "whySpreading": "Athletes and gyms are sharing race photos, relay wins and on-course moments tagged #hyroxdubai.",
+   "multiple": 3.25,
+   "creators": 4,
+   "totalViews": 300745,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "firstSeen": "2026-11-28T04:19:56.000Z",
+   "spread": [
+    {
+     "date": "2026-11-28",
+     "views": 77611
+    },
+    {
+     "date": "2026-11-29",
+     "views": 77611
+    },
+    {
+     "date": "2026-11-30",
+     "views": 144361
+    },
+    {
+     "date": "2026-12-01",
+     "views": 244645
+    },
+    {
+     "date": "2026-12-02",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-03",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-04",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-05",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-06",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-07",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-08",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-09",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-10",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-11",
+     "views": 300745
+    },
+    {
+     "date": "2026-12-12",
+     "views": 300745
+    }
+   ],
+   "videos": [
+    {
+     "id": "cnt_68fe0ccf2cea88fb3d2b6253ab2c",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgZWHWQMBEn/",
+     "handle": "hannahdavies_fitness",
+     "displayName": "Hannah",
+     "followers": 6922,
+     "views": 100284,
+     "likes": 1062,
+     "comments": 35,
+     "shares": null,
+     "multiple": 14.49,
+     "publishedAt": "2026-12-01T06:34:05.000Z",
+     "caption": "‘I’M STARVING’ 😭\n\nWhen you’re 15km and (almost) 15 stations down & all you can think about is what’s for dinner lolll\n\nSorry about that @malssawm_ 😂\n\n#hyrox #hyroxrace #hyroxdubai #hyroxme #hyroxworld",
+     "thumb": "assets/thumbs/cnt_68fe0ccf2cea88fb3d2b6253ab2c.jpg",
+     "avatar": "assets/avatars/prf_082e8929a50ef507fb760871d226.jpg",
+     "duration": 13.399
+    },
+    {
+     "id": "cnt_d70f67feec050046f79cbe823fd6",
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@squatwolf/video/7714667330797702401",
+     "handle": "squatwolf",
+     "displayName": "SQUATWOLF",
+     "followers": 17092,
+     "views": 56100,
+     "likes": 4124,
+     "comments": 44,
+     "shares": 223,
+     "multiple": 3.28,
+     "publishedAt": "2026-12-02T16:00:00.000Z",
+     "caption": "When the HYROX photos actually deliver 🔥 #hyrox #hybridathlete #hyroxtraining #gymtok #workout #fyp #squatwolf #raceday",
+     "thumb": "assets/thumbs/cnt_d70f67feec050046f79cbe823fd6.jpg",
+     "avatar": "assets/avatars/prf_27a27920be1f4e4dfdf8a41668de.jpg",
+     "duration": 10
+    },
+    {
+     "id": "cnt_073d30dc998acb2af555c2840974",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgXlnEhN-wc/",
+     "handle": "crossfitalioth",
+     "displayName": "Alioth",
+     "followers": 20723,
+     "views": 66750,
+     "likes": 841,
+     "comments": 9,
+     "shares": null,
+     "multiple": 3.22,
+     "publishedAt": "2026-11-30T14:22:02.000Z",
+     "caption": "ALIOTH TEAM 🏆🔥\n\nHYROX Dubai Relay Champions!\n\nFrom coaching on the gym floor to racing side by side, this is what the Alioth community is all about.\n\nAn absolutely crazy time, an incredible performance and a well-deserved place on the podium!\n\nOur Coaches didn’t just show up to compete; they showed everyone what hard work, consistency and determination look like.\n\nProud moment for Team Alioth. The coaching doesn’t stop on the floor. The results speak for themselves! ❤️‍🔥\n\nفريق أليوث 🏆🔥\n\nأبطال سباق التتابع في هايروكس دبي!\n\nمن التدريب داخل الصالة الرياضية إلى المنافسة جنبًا إلى جنب، هذه هي روح مجتمع أليوث الحقيقية!\n\nزمن مذهل، أداء استثنائي، ومكان مستحق على منصة التتويج!\n\nلم يشارك مدربنا لمجرد المنافسة، بل أظهر للجميع معنى العمل الجاد والالتزام والإصرار.\n\nلحظة فخر لفريق أليوث. التدريب لا يتوقف عند حدود الصالة الرياضية، والنتائج تتحدث عن نفسها! ❤️‍🔥\n\n#hyroxdubai #hyrox #alioth #beyourownhero #aliothcommunity",
+     "thumb": "assets/thumbs/cnt_073d30dc998acb2af555c2840974.jpg",
+     "avatar": "assets/avatars/prf_c9de0ad052fe7c46f92d7e5e03b7.jpg",
+     "duration": 25.6
+    },
+    {
+     "id": "cnt_d06f2094fd41d3a1ee140b9807d3",
+     "platform": "instagram",
+     "url": "https://www.instagram.com/reel/DgRYOA9tARe/",
+     "handle": "swa23_",
+     "displayName": "SWA",
+     "followers": 33361,
+     "views": 77611,
+     "likes": 2163,
+     "comments": 72,
+     "shares": null,
+     "multiple": 2.33,
+     "publishedAt": "2026-11-28T04:19:56.000Z",
+     "caption": "Habibi vibes 🇦🇪❤️\n\n#hyrox #dubai #dj #hyroxdubai #nancyajram",
+     "thumb": "assets/thumbs/cnt_d06f2094fd41d3a1ee140b9807d3.jpg",
+     "avatar": "assets/avatars/prf_310acf94b848ad62c6eebf44c9b6.jpg",
+     "duration": 11.817
+    }
+   ]
+  }
+ ]
+}
