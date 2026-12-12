@@ -78,17 +78,17 @@ function Ticker({ trends, onOpen }: { trends: Trend[]; onOpen: (t: Trend) => voi
   )
 }
 
-function Feed({ region, setRegion, cat, setCat, onOpen, inert, onHelp, onBoosts, calls }: { onHelp: () => void; onBoosts: () => void; calls: Call[]; inert: boolean; region: Region; setRegion: (r: Region) => void; cat: string; setCat: (c: string) => void; onOpen: (t: Trend) => void }) {
+function Feed({ region, setRegion, cat, setCat, onOpen, inert, hidden, onHelp, onBoosts, calls }: { hidden: boolean; onHelp: () => void; onBoosts: () => void; calls: Call[]; inert: boolean; region: Region; setRegion: (r: Region) => void; cat: string; setCat: (c: string) => void; onOpen: (t: Trend) => void }) {
   const inRegion = useMemo(() => data.trends.filter((t) => t.region === region), [region])
-  const cats = CATS.filter((c) => inRegion.some((t) => t.category === c.key))
+  const cats = CATS.filter((c) => c.key === cat || inRegion.some((t) => t.category === c.key))
   const ranked = useMemo(() => [...inRegion].sort(byMultiple), [inRegion])
   const shown = ranked.filter((t) => cat === 'all' || t.category === cat)
   const fire = shown.filter((t) => t.lane === 'catching-fire')
   const every = shown.filter((t) => t.lane === 'everywhere')
   const [seen, setSeen] = useState(() => !!store.get('early.intro', 0))
-  const mine = calls.flatMap((c) => { const t = data.trends.find((x) => x.id === c.id); return t ? [{ t, date: c.date }] : [] })
+  const mine = calls.flatMap((c) => { const t = data.trends.find((x) => x.id === c.id && x.lane === 'catching-fire'); return t ? [{ t, date: c.date }] : [] })
   return (
-    <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto">
+    <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto" style={{ visibility: hidden ? 'hidden' : undefined }}>
       <header className="sticky top-0 z-20 flex items-center justify-between bg-canvas/90 px-5 pb-3 pt-5 backdrop-blur">
         <div>
           <Wordmark />
@@ -125,6 +125,9 @@ function Feed({ region, setRegion, cat, setCat, onOpen, inert, onHelp, onBoosts,
           )
         })}
       </div>
+      {shown.length === 0 && (
+        <p className="px-5 pt-10 text-center text-[13px] leading-5 text-t2">No {(CATS.find((c) => c.key === cat)?.label ?? '').toLowerCase()} trends {region === 'UAE' ? 'in the UAE' : 'worldwide'} this week.</p>
+      )}
       {fire.length > 0 && (
         <section className="mt-6">
           <div className="px-5">
@@ -151,7 +154,7 @@ function Feed({ region, setRegion, cat, setCat, onOpen, inert, onHelp, onBoosts,
         </section>
       )}
       <footer className="px-5 pb-10 pt-8 text-[12px] leading-[18px] text-t3">
-        <p>Ranked from <span className="num">{totalVideos.toLocaleString('en-US')}</span> videos posted {fmtDate(data.window.from)} to {fmtDate(data.window.to)}{SEP}<button onClick={onBoosts} className="underline decoration-t3 underline-offset-2"><span className="num">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts filtered out</button>.</p>
+        <p>Ranked from the top <span className="num">{(data.stats.unique ?? data.stats.fetched).toLocaleString('en-US')}</span> of <span className="num">{totalVideos.toLocaleString('en-US')}</span> matching videos posted {fmtDate(data.window.from)} to {fmtDate(data.window.to)}{SEP}<button onClick={onBoosts} className="underline decoration-t3 underline-offset-2"><span className="num">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts filtered out</button>.</p>
         <p className="mt-1">Data from Oriane{SEP}references from Mobbin{SEP}built with Devin</p>
       </footer>
     </div>
@@ -192,7 +195,7 @@ function VideoRow({ v }: { v: Video }) {
   )
 }
 
-function TrendPage({ trend, onBack, onCall, onHelp, inert, business }: { business: boolean; onHelp: () => void; trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
+function TrendPage({ trend, onBack, onCall, onHelp, inert, business, calledOn }: { calledOn?: string; business: boolean; onHelp: () => void; trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
   const videos = [...trend.videos].sort(byMultiple)
   const [copied, setCopied] = useState(false)
   const timer = useRef<number | undefined>(undefined)
@@ -237,21 +240,23 @@ function TrendPage({ trend, onBack, onCall, onHelp, inert, business }: { busines
       <div className="flex-none border-t border-hairline bg-canvas px-5 pb-5 pt-3">
         {business
           ? <button onClick={copyTeam} className="press fire-bg flex h-[52px] w-full items-center justify-center gap-2 rounded-full text-[15px] font-bold text-canvas">{Icon.copy}{copied ? 'Copied' : 'Copy for my team'}</button>
-          : <button onClick={onCall} className="press fire-bg h-[52px] w-full rounded-full text-[15px] font-bold text-canvas">{`Call it${SEP}${today()}`}</button>}
+          : trend.lane === 'catching-fire'
+            ? <button onClick={onCall} className="press fire-bg h-[52px] w-full rounded-full text-[15px] font-bold text-canvas">{calledOn ? `Called it${SEP}${fmtDate(calledOn)}` : `Call it${SEP}${today()}`}</button>
+            : <button onClick={onCall} className="press flex h-[52px] w-full items-center justify-center gap-2 rounded-full bg-t1 text-[15px] font-bold text-canvas">{Icon.out}Share</button>}
       </div>
     </motion.div>
   )
 }
 
-function ShareCard({ trend, cardRef }: { trend: Trend; cardRef: React.RefObject<HTMLDivElement | null> }) {
+function ShareCard({ trend, cardRef, calledOn }: { calledOn?: string; trend: Trend; cardRef: React.RefObject<HTMLDivElement | null> }) {
   return (
     <div ref={cardRef} className="relative flex flex-col overflow-hidden bg-canvas" style={{ width: 230, aspectRatio: '9 / 16', padding: 16, borderRadius: 20 }}>
       <div className="absolute inset-x-0 top-0" style={{ height: 240, background: 'radial-gradient(120% 90% at 50% 0%, #FF5A1F55 0%, #FF6B0022 42%, transparent 72%)' }} />
       <div className="relative flex items-center justify-between">
         <Wordmark size={12} />
-        <span className="micro rounded-full bg-elevated px-2 py-1 text-t1" style={{ fontSize: 8 }}>{today()}</span>
+        <span className="micro rounded-full bg-elevated px-2 py-1 text-t1" style={{ fontSize: 8 }}>{calledOn ? fmtDate(calledOn) : today()}</span>
       </div>
-      <div className="relative mt-7 text-[11px] text-t2">I called it on <span className="num">{today()}</span></div>
+      <div className="relative mt-7 text-[11px] text-t2">{calledOn ? <>I called it on <span className="num">{fmtDate(calledOn)}</span></> : 'Spotted on EARLY'}</div>
       <div className="clamp2 relative mt-1 text-[18px] font-bold leading-[22px]">{trend.name}</div>
       <div className="relative mt-3">
         <span className="num fire-text text-[52px] font-bold leading-[56px]">{fmtMult(trend.multiple)}</span>
@@ -278,14 +283,17 @@ async function copyText(text: string) {
   return ok
 }
 
-function CallSheet({ trend, onClose }: { trend: Trend; onClose: () => void }) {
+const EMBERS = Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2 + (i % 2) * 0.2, r = 90 + (i % 4) * 28; return { dx: Math.round(Math.cos(a) * r), dy: Math.round(Math.sin(a) * r - 40), d: 260 + (i % 3) * 30 } })
+
+function CallSheet({ trend, onClose, calledOn }: { calledOn?: string; trend: Trend; onClose: () => void }) {
   const cardRef = useRef<HTMLDivElement>(null)
   const [copied, setCopied] = useState(false)
   const [saving, setSaving] = useState(false)
   const [failed, setFailed] = useState<string | null>(null)
   const timer = useRef<number | undefined>(undefined)
   useEffect(() => () => window.clearTimeout(timer.current), [])
-  const text = `I called it on ${today()}: ${trend.name}, ${fmtNum(trend.totalViews)} views, ${fmtMult(trend.multiple)} breakout. Found with EARLY`
+  const facts = `${trend.name}, ${fmtNum(trend.totalViews)} views, ${fmtMult(trend.multiple)} breakout`
+  const text = calledOn ? `I called it on ${fmtDate(calledOn)}: ${facts}. Found with EARLY` : `Spotted on EARLY: ${facts}.`
   const save = async () => {
     if (!cardRef.current || saving) return
     setSaving(true); setFailed(null)
@@ -308,9 +316,12 @@ function CallSheet({ trend, onClose }: { trend: Trend; onClose: () => void }) {
     } else setFailed('Could not copy')
   }
   return (
-    <Sheet title="You called it" onClose={onClose}>
+    <Sheet title={calledOn ? 'You called it' : 'Share this trend'} onClose={onClose}>
         <div className="mt-4 flex justify-center">
-          <div className="rounded-[21px] border border-hairline"><ShareCard trend={trend} cardRef={cardRef} /></div>
+          <div className="relative rounded-[21px] border border-hairline">
+            <ShareCard trend={trend} cardRef={cardRef} calledOn={calledOn} />
+            {calledOn && EMBERS.map((e, i) => <span key={i} className="ember" style={{ '--dx': `${e.dx}px`, '--dy': `${e.dy}px`, animationDelay: `${e.d}ms` } as React.CSSProperties} />)}
+          </div>
         </div>
         <div className="mt-5 grid grid-cols-2 gap-3">
           <button onClick={save} disabled={saving} className="press fire-bg flex h-12 items-center justify-center gap-2 rounded-full text-[14px] font-bold text-canvas disabled:opacity-70">{Icon.save}{saving ? 'Saving' : 'Save image'}</button>
@@ -337,19 +348,19 @@ export default function App() {
   const [open, setOpen] = useState<Trend | null>(null)
   const [sheet, setSheet] = useState<SheetKind>(null)
   const [calls, setCalls] = useState<Call[]>(() => { const c = store.get<Call[]>('early.calls', []); return Array.isArray(c) ? c.filter((x) => x && typeof x.id === 'string' && typeof x.date === 'string') : [] })
-  const setRegion = (r: Region) => { setRegionRaw(r); setCat('all') }
   const closeSheet = useCallback(() => setSheet(null), [])
   const back = () => { setSheet(null); setOpen(null) }
   const help = useCallback(() => setSheet('explain'), [])
   const showBoosts = useCallback(() => setSheet('boosts'), [])
   const callIt = () => {
-    if (open && !calls.some((c) => c.id === open.id)) {
+    if (open && open.lane === 'catching-fire' && !calls.some((c) => c.id === open.id)) {
       const next = [{ id: open.id, date: isoToday() }, ...calls]
       setCalls(next); store.set('early.calls', next)
     }
     setSheet('call')
   }
   const covered = !!open || !!sheet
+  const calledOn = open && open.lane === 'catching-fire' ? calls.find((c) => c.id === open.id)?.date : undefined
   return (
     <MotionConfig reducedMotion="user">
       <div className="shell">
@@ -366,9 +377,8 @@ export default function App() {
         <main className="phone">
           <div className="absolute inset-0 flex flex-col">
             <div className="relative flex-1">
-              {tab === 'discover'
-                ? <Feed region={region} setRegion={setRegion} cat={cat} setCat={setCat} onOpen={setOpen} inert={covered} onHelp={help} onBoosts={showBoosts} calls={calls} />
-                : <Business inert={covered} onOpen={setOpen} />}
+              <Feed region={region} setRegion={setRegionRaw} cat={cat} setCat={setCat} onOpen={setOpen} inert={covered || tab !== 'discover'} hidden={tab !== 'discover'} onHelp={help} onBoosts={showBoosts} calls={calls} />
+              <Business inert={covered || tab !== 'business'} hidden={tab !== 'business'} onOpen={setOpen} />
             </div>
             <nav inert={covered} aria-label="Sections" className="grid flex-none grid-cols-2 border-t border-hairline bg-canvas pb-2 pt-1.5">
               {TABS.map((t) => (
@@ -378,9 +388,9 @@ export default function App() {
               ))}
             </nav>
           </div>
-          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={callIt} onHelp={help} inert={!!sheet} business={tab === 'business'} />}</AnimatePresence>
+          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={callIt} onHelp={help} inert={!!sheet} business={tab === 'business'} calledOn={calledOn} />}</AnimatePresence>
           <AnimatePresence>
-            {open && sheet === 'call' && <CallSheet key="call" trend={open} onClose={closeSheet} />}
+            {open && sheet === 'call' && <CallSheet key="call" trend={open} onClose={closeSheet} calledOn={calledOn} />}
             {sheet === 'explain' && <ExplainSheet key="explain" onClose={closeSheet} />}
             {sheet === 'boosts' && <BoostSheet key="boosts" onClose={closeSheet} />}
           </AnimatePresence>

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import boostsRaw from '../data/boosts.json'
+import uaeIds from '../data/uae_ids.json'
 import { PLATFORM_NAME, SEP, Trend, data, fmtMult, fmtNum, today } from './data'
 import { Icon, Tile } from './ui'
 
@@ -118,9 +119,16 @@ const MOVES: Record<string, { move: string; uae?: string }> = {
   'adventure-motorbike-trips': { move: 'Film an off-road route your guests can take, from the trail itself.' },
 }
 
+// A global trend already has a foothold in the UAE if a UAE trend covers the same subject or one of its videos came from a UAE search.
+const uaeSet = new Set(uaeIds as string[])
+function inUAE(t: Trend): boolean {
+  const m = MOVES[t.id]
+  return (!!m?.uae && data.trends.some((x) => x.id === m.uae && x.region === 'UAE')) || t.videos.some((v) => uaeSet.has(v.id))
+}
+
 export function briefText(t: Trend): string {
   const m = MOVES[t.id]
-  const also = m?.uae && data.trends.some((x) => x.id === m.uae && x.region === 'UAE')
+  const also = inUAE(t)
   const tag = t.region === 'UAE' ? 'Catching fire in the UAE' : also ? 'Also starting in the UAE' : 'Not in the UAE yet'
   const head = [t.name, `${fmtMult(t.multiple)} breakout`, `${fmtNum(t.totalViews)} views`, `${t.creators} creators`, tag].join(SEP)
   return `${head}.${m ? ` Your move: ${m.move}` : ''} Found with EARLY.`
@@ -129,7 +137,7 @@ export function briefText(t: Trend): string {
 function BriefItem({ t, abroad, onOpen }: { t: Trend; abroad?: boolean; onOpen: () => void }) {
   const top = [...t.videos].sort((a, b) => (b.multiple ?? 0) - (a.multiple ?? 0))[0]
   const m = MOVES[t.id]
-  const also = abroad && m?.uae && data.trends.some((x) => x.id === m.uae && x.region === 'UAE')
+  const also = abroad && inUAE(t)
   const fire = t.lane === 'catching-fire'
   return (
     <button onClick={onOpen} className="press w-full rounded-2xl bg-surface p-3.5 text-left active:bg-elevated" style={{ border: `1px solid ${fire ? '#FF5A1F40' : '#27272E'}` }}>
@@ -157,14 +165,17 @@ function BriefItem({ t, abroad, onOpen }: { t: Trend; abroad?: boolean; onOpen: 
   )
 }
 
-export function Business({ inert, onOpen }: { inert: boolean; onOpen: (t: Trend) => void }) {
-  const [biz, setBiz] = useState(BIZ[0])
+const uaeCount = (cat: string) => data.trends.filter((t) => t.category === cat && t.region === 'UAE').length
+const DEFAULT_BIZ = BIZ.reduce((best, b) => (uaeCount(b.cat) > uaeCount(best.cat) ? b : best), BIZ[0])
+
+export function Business({ inert, hidden, onOpen }: { hidden: boolean; inert: boolean; onOpen: (t: Trend) => void }) {
+  const [biz, setBiz] = useState(DEFAULT_BIZ)
   const inCat = data.trends.filter((t) => t.category === biz.cat).sort((a, b) => b.multiple - a.multiple)
   const near = inCat.filter((t) => t.region === 'UAE')
   const abroad = inCat.filter((t) => t.region === 'global')
   return (
-    <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto px-5 pb-10">
-      <header className="pt-6">
+    <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto px-5 pb-10" style={{ visibility: hidden ? 'hidden' : undefined }}>
+      <header className="pt-5">
         <h1 className="text-[24px] font-bold leading-[30px]">Your weekly trend brief</h1>
         <p className="mt-1 text-[13px] text-t2">UAE{SEP}<span className="num">{today()}</span></p>
       </header>
@@ -174,16 +185,18 @@ export function Business({ inert, onOpen }: { inert: boolean; onOpen: (t: Trend)
           return <button key={b.key} role="tab" aria-selected={on} onClick={() => setBiz(b)} className={`press h-9 flex-none rounded-full px-3.5 text-[13px] font-medium ${on ? 'bg-t1 text-canvas' : 'border border-hairline bg-surface text-t2'}`}>{b.label}</button>
         })}
       </div>
-      <section className="mt-6">
-        <h2 className="flex items-center gap-1.5 text-[18px] font-semibold leading-6">{Icon.flame} Catching fire near you</h2>
-        {near.length ? <div className="mt-3 flex flex-col gap-3">{near.map((t) => <BriefItem key={t.id} t={t} onOpen={() => onOpen(t)} />)}</div>
-          : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is catching fire in the UAE this week.</p>}
-      </section>
-      <section className="mt-7">
-        <h2 className="text-[18px] font-semibold leading-6">Taking off abroad</h2>
-        {abroad.length ? <div className="mt-3 flex flex-col gap-3">{abroad.map((t) => <BriefItem key={t.id} t={t} abroad onOpen={() => onOpen(t)} />)}</div>
-          : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is taking off abroad this week.</p>}
-      </section>
+      <div className="flex flex-col">
+        <section className="mt-7" style={{ order: near.length ? 1 : 2 }}>
+          <h2 className="flex items-center gap-1.5 text-[18px] font-semibold leading-6">{Icon.flame} Catching fire near you</h2>
+          {near.length ? <div className="mt-3 flex flex-col gap-3">{near.map((t) => <BriefItem key={t.id} t={t} onOpen={() => onOpen(t)} />)}</div>
+            : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is catching fire in the UAE this week.</p>}
+        </section>
+        <section className="mt-7" style={{ order: near.length ? 2 : 1 }}>
+          <h2 className="text-[18px] font-semibold leading-6">Taking off abroad</h2>
+          {abroad.length ? <div className="mt-3 flex flex-col gap-3">{abroad.map((t) => <BriefItem key={t.id} t={t} abroad onOpen={() => onOpen(t)} />)}</div>
+            : <p className="mt-2 text-[13px] leading-5 text-t2">Nothing in {biz.word} is taking off abroad this week.</p>}
+        </section>
+      </div>
       <p className="mt-8 text-[12px] leading-[18px] text-t3">This brief arrives every Monday on the Business plan{SEP}AED 180 a month.</p>
     </div>
   )

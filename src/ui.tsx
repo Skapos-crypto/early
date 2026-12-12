@@ -4,13 +4,18 @@ import { Trend, Video, asset, fmtDate, fmtMult, PLATFORM_NAME } from './data'
 
 export function Tile({ src, platform, className, style, small }: { src: string | null; platform: string; className?: string; style?: React.CSSProperties; small?: boolean }) {
   const [bad, setBad] = useState(false)
+  const [ok, setOk] = useState(false)
   if (!src || bad)
     return (
       <div className={`flex items-center justify-center overflow-hidden ${className ?? ''}`} style={{ background: 'linear-gradient(160deg,#26262D 0%,#3a1c10 100%)', ...style }}>
         {!small && <span className="micro text-t2" style={{ fontSize: 8 }}>{PLATFORM_NAME[platform] ?? platform}</span>}
       </div>
     )
-  return <img src={asset(src)} alt="" draggable={false} onError={() => setBad(true)} className={`object-cover ${className ?? ''}`} style={style} />
+  return (
+    <span className={`relative block overflow-hidden ${ok ? '' : 'shimmer'} ${className ?? ''}`} style={style}>
+      <img ref={(el) => { if (el?.complete && el.naturalWidth) setOk(true) }} src={asset(src)} alt="" draggable={false} onLoad={() => setOk(true)} onError={() => setBad(true)} className="block h-full w-full object-cover" style={{ opacity: ok ? 1 : 0, transition: 'opacity 200ms' }} />
+    </span>
+  )
 }
 
 const counted = new Set<string>()
