@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
 import { toPng } from 'html-to-image'
 import { CATS, PLATFORM_NAME, PLATFORM_TAG, SEP, Trend, Video, data, fmtDate, fmtMult, fmtNum, today, totalVideos } from './data'
+import { BoostSheet, Business, ExplainSheet, Help, Sheet, store } from './extra'
 import { CountUp, Icon, Sparkline, SpreadChart, ThumbFan, ThumbRow, Tile } from './ui'
 
 type Region = 'global' | 'UAE'
@@ -30,16 +31,18 @@ function RegionToggle({ region, onChange }: { region: Region; onChange: (r: Regi
   )
 }
 
-function TrendCard({ trend, full, thumbs, onOpen }: { trend: Trend; full?: boolean; thumbs?: number; onOpen: () => void }) {
+function TrendCard({ trend, full, thumbs, onOpen, onHelp }: { trend: Trend; full?: boolean; thumbs?: number; onOpen: () => void; onHelp: () => void }) {
   const fire = trend.lane === 'catching-fire'
   const top = [...trend.videos].sort(byMultiple)[0]
   const topLine = top && [`@${top.handle}`, PLATFORM_NAME[top.platform], top.views != null ? fmtNum(top.views) : null, top.publishedAt ? fmtDate(top.publishedAt) : null].filter(Boolean).join(SEP)
   return (
-    <button onClick={onOpen} className={`press flex flex-col rounded-2xl bg-surface text-left active:bg-elevated ${full ? 'w-full' : 'flex-none snap-start'}`} style={{ width: full ? undefined : 268, minHeight: 268, padding: 14, border: `1px solid ${fire ? '#FF5A1F40' : '#27272E'}` }}>
+    <div className={`press relative flex flex-col rounded-2xl bg-surface text-left ${full ? 'w-full' : 'flex-none snap-start'}`} style={{ width: full ? undefined : 268, minHeight: 268, padding: 14, border: `1px solid ${fire ? '#FF5A1F40' : '#27272E'}` }}>
+      <button onClick={onOpen} aria-label={`${trend.name}, ${fmtMult(trend.multiple)} breakout`} className="absolute inset-0 rounded-2xl" />
+      <div className="pointer-events-none relative flex flex-1 flex-col">
       <div className="flex w-full items-start justify-between">
         <div>
           <CountUp key={trend.id} id={trend.id} value={trend.multiple} className={`num block text-[28px] font-bold leading-8 ${fire ? 'fire-text' : 'text-t1'}`} />
-          <span className="micro mt-0.5 block text-t3">Breakout</span>
+          <span className="micro flex items-center gap-0.5 text-t3">Breakout<Help onClick={onHelp} /></span>
         </div>
         <Sparkline spread={trend.spread} color={fire ? '#FF5A1F' : '#34D399'} />
       </div>
@@ -51,7 +54,8 @@ function TrendCard({ trend, full, thumbs, onOpen }: { trend: Trend; full?: boole
           <span className="num text-[13px] font-bold text-t1">{fmtNum(trend.totalViews)}</span> views{SEP}<span className="num text-[13px] font-bold text-t1">{trend.creators}</span> creators
         </div>
       </div>
-    </button>
+    </div>
+    </div>
   )
 }
 
@@ -74,20 +78,43 @@ function Ticker({ trends, onOpen }: { trends: Trend[]; onOpen: (t: Trend) => voi
   )
 }
 
-function Feed({ region, setRegion, cat, setCat, onOpen, inert }: { inert: boolean; region: Region; setRegion: (r: Region) => void; cat: string; setCat: (c: string) => void; onOpen: (t: Trend) => void }) {
+function Feed({ region, setRegion, cat, setCat, onOpen, inert, onHelp, onBoosts, calls }: { onHelp: () => void; onBoosts: () => void; calls: Call[]; inert: boolean; region: Region; setRegion: (r: Region) => void; cat: string; setCat: (c: string) => void; onOpen: (t: Trend) => void }) {
   const inRegion = useMemo(() => data.trends.filter((t) => t.region === region), [region])
   const cats = CATS.filter((c) => inRegion.some((t) => t.category === c.key))
   const ranked = useMemo(() => [...inRegion].sort(byMultiple), [inRegion])
   const shown = ranked.filter((t) => cat === 'all' || t.category === cat)
   const fire = shown.filter((t) => t.lane === 'catching-fire')
   const every = shown.filter((t) => t.lane === 'everywhere')
+  const [seen, setSeen] = useState(() => !!store.get('early.intro', 0))
+  const mine = calls.flatMap((c) => { const t = data.trends.find((x) => x.id === c.id); return t ? [{ t, date: c.date }] : [] })
   return (
     <div inert={inert} className="noscroll absolute inset-0 overflow-y-auto">
       <header className="sticky top-0 z-20 flex items-center justify-between bg-canvas/90 px-5 pb-3 pt-5 backdrop-blur">
-        <Wordmark />
+        <div>
+          <Wordmark />
+          <div className="mt-1.5 text-[11px] leading-3 text-t3">Updated <span className="num">{UPDATED}</span></div>
+        </div>
         <RegionToggle region={region} onChange={setRegion} />
       </header>
       <Ticker key={region} trends={ranked} onOpen={onOpen} />
+      {!seen && (
+        <div className="mx-5 mt-4 rounded-2xl border border-hairline bg-surface p-3.5">
+          <p className="text-[13px] leading-5 text-t1">Early shows trends while they're still small. Every card is real: <span className="num font-bold">{(data.stats.unique ?? 0).toLocaleString('en-US')}</span> videos from TikTok, Instagram and YouTube, {fmtDate(data.window.from)} to {fmtDate(data.window.to)}.</p>
+          <button onClick={() => { store.set('early.intro', 1); setSeen(true) }} className="press mt-3 h-9 rounded-full bg-t1 px-4 text-[13px] font-semibold text-canvas">Got it</button>
+        </div>
+      )}
+      {mine.length > 0 && (
+        <section className="mt-4" aria-label="Your calls">
+          <h2 className="micro px-5 text-t3">Your calls</h2>
+          <div className="noscroll mt-2 flex gap-2 overflow-x-auto px-5">
+            {mine.map(({ t, date }) => (
+              <button key={t.id} onClick={() => onOpen(t)} className="press flex h-9 flex-none items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 text-[13px] font-medium text-t1" style={{ borderColor: '#FF5A1F40', background: '#FF5A1F14' }}>
+                {t.name}<span className="text-t2">{SEP}called <span className="num">{fmtDate(date)}</span></span>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
       <div className="noscroll flex gap-2 overflow-x-auto px-5 pb-1 pt-4">
         {[{ key: 'all', label: 'All' }, ...cats].map((c) => {
           const on = cat === c.key
@@ -105,10 +132,10 @@ function Feed({ region, setRegion, cat, setCat, onOpen, inert }: { inert: boolea
             <p className="mt-0.5 text-[13px] text-t2">Small creators, big jumps</p>
           </div>
           {fire.length === 1 ? (
-            <div className="mt-3 px-5"><TrendCard key={fire[0].id} trend={fire[0]} full thumbs={3} onOpen={() => onOpen(fire[0])} /></div>
+            <div className="mt-3 px-5"><TrendCard key={fire[0].id} trend={fire[0]} full thumbs={3} onOpen={() => onOpen(fire[0])} onHelp={onHelp} /></div>
           ) : (
             <div className="noscroll mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-1" style={{ scrollPaddingLeft: 20 }}>
-              {fire.map((t) => <TrendCard key={t.id} trend={t} onOpen={() => onOpen(t)} />)}
+              {fire.map((t) => <TrendCard key={t.id} trend={t} onOpen={() => onOpen(t)} onHelp={onHelp} />)}
               <span className="w-2 flex-none" />
             </div>
           )}
@@ -119,12 +146,12 @@ function Feed({ region, setRegion, cat, setCat, onOpen, inert }: { inert: boolea
           <h2 className="text-[18px] font-semibold leading-6">Everywhere</h2>
           <p className="mt-0.5 text-[13px] text-t2">Already in millions of feeds</p>
           <div className="mt-3 flex flex-col gap-3">
-            {every.map((t) => <TrendCard key={t.id} trend={t} full onOpen={() => onOpen(t)} />)}
+            {every.map((t) => <TrendCard key={t.id} trend={t} full onOpen={() => onOpen(t)} onHelp={onHelp} />)}
           </div>
         </section>
       )}
       <footer className="px-5 pb-10 pt-8 text-[12px] leading-[18px] text-t3">
-        <p>Ranked from <span className="num">{totalVideos.toLocaleString('en-US')}</span> videos posted {fmtDate(data.window.from)} to {fmtDate(data.window.to)}{SEP}<span className="num">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts filtered out.</p>
+        <p>Ranked from <span className="num">{totalVideos.toLocaleString('en-US')}</span> videos posted {fmtDate(data.window.from)} to {fmtDate(data.window.to)}{SEP}<button onClick={onBoosts} className="underline decoration-t3 underline-offset-2"><span className="num">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts filtered out</button>.</p>
         <p className="mt-1">Data from Oriane{SEP}references from Mobbin{SEP}built with Devin</p>
       </footer>
     </div>
@@ -165,7 +192,7 @@ function VideoRow({ v }: { v: Video }) {
   )
 }
 
-function TrendPage({ trend, onBack, onCall, inert }: { trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
+function TrendPage({ trend, onBack, onCall, onHelp, inert }: { onHelp: () => void; trend: Trend; onBack: () => void; onCall: () => void; inert: boolean }) {
   const videos = [...trend.videos].sort(byMultiple)
   return (
     <motion.div inert={inert} className="absolute inset-0 z-30 flex flex-col bg-canvas" initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ duration: 0.3, ease: [0.3, 0.7, 0.2, 1] }}>
@@ -177,7 +204,7 @@ function TrendPage({ trend, onBack, onCall, inert }: { trend: Trend; onBack: () 
         <h1 className="mt-3 text-[24px] font-bold leading-[30px]">{trend.name}</h1>
         <div className="mt-3 flex items-baseline gap-2.5">
           <span className="num fire-text text-[44px] font-bold leading-[48px]">{fmtMult(trend.multiple)}</span>
-          <span className="text-[13px] text-t2">median breakout</span>
+          <span className="flex items-center gap-0.5 text-[13px] text-t2">median breakout<Help onClick={onHelp} /></span>
         </div>
         <p className="mt-3 text-[13px] leading-5 text-t2">{trend.whySpreading}</p>
         <div className="mt-5 grid grid-cols-3 rounded-2xl border border-hairline bg-surface py-3.5">
@@ -247,24 +274,6 @@ function CallSheet({ trend, onClose }: { trend: Trend; onClose: () => void }) {
   const [failed, setFailed] = useState<string | null>(null)
   const timer = useRef<number | undefined>(undefined)
   useEffect(() => () => window.clearTimeout(timer.current), [])
-  const sheetRef = useRef<HTMLDivElement>(null)
-  const closeRef = useRef<HTMLButtonElement>(null)
-  useEffect(() => {
-    const prev = document.activeElement as HTMLElement | null
-    closeRef.current?.focus()
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') { onClose(); return }
-      if (e.key !== 'Tab' || !sheetRef.current) return
-      const f = [...sheetRef.current.querySelectorAll<HTMLElement>('button:not([disabled])')]
-      if (!f.length) return
-      const first = f[0], last = f[f.length - 1], a = document.activeElement
-      if (!sheetRef.current.contains(a)) { e.preventDefault(); first.focus() }
-      else if (e.shiftKey && a === first) { e.preventDefault(); last.focus() }
-      else if (!e.shiftKey && a === last) { e.preventDefault(); first.focus() }
-    }
-    document.addEventListener('keydown', onKey)
-    return () => { document.removeEventListener('keydown', onKey); prev?.focus?.() }
-  }, [onClose])
   const text = `I called it on ${today()}: ${trend.name}, ${fmtNum(trend.totalViews)} views, ${fmtMult(trend.multiple)} breakout. Found with EARLY`
   const save = async () => {
     if (!cardRef.current || saving) return
@@ -288,14 +297,7 @@ function CallSheet({ trend, onClose }: { trend: Trend; onClose: () => void }) {
     } else setFailed('Could not copy')
   }
   return (
-    <>
-      <motion.div className="absolute inset-0 z-40 bg-black" initial={{ opacity: 0 }} animate={{ opacity: 0.65 }} exit={{ opacity: 0 }} transition={{ duration: 0.28 }} onClick={onClose} />
-      <motion.div role="dialog" aria-label="You called it" aria-modal="true" ref={sheetRef} className="noscroll absolute inset-x-0 bottom-0 z-50 max-h-full overflow-y-auto rounded-t-[28px] border-t border-hairline bg-surface px-5 pb-6 pt-2.5" initial={{ y: '100%' }} animate={{ y: 0 }} exit={{ y: '100%' }} transition={{ duration: 0.28, ease: [0.2, 0.8, 0.2, 1] }}>
-        <div className="mx-auto h-1 w-9 rounded-full bg-pressed" />
-        <div className="mt-3 flex items-center justify-between">
-          <h2 className="text-[18px] font-semibold">You called it</h2>
-          <button ref={closeRef} onClick={onClose} aria-label="Close" className="press flex h-9 w-9 items-center justify-center rounded-full bg-elevated text-t2 active:bg-pressed">{Icon.close}</button>
-        </div>
+    <Sheet title="You called it" onClose={onClose}>
         <div className="mt-4 flex justify-center">
           <div className="rounded-[21px] border border-hairline"><ShareCard trend={trend} cardRef={cardRef} /></div>
         </div>
@@ -304,19 +306,39 @@ function CallSheet({ trend, onClose }: { trend: Trend; onClose: () => void }) {
           <button onClick={copy} className="press flex h-12 items-center justify-center gap-2 rounded-full bg-elevated text-[14px] font-semibold text-t1 active:bg-pressed">{Icon.copy}{copied ? 'Copied' : 'Copy'}</button>
         </div>
         {failed && <p role="alert" className="mt-3 text-center text-[12px] text-t2">{failed}</p>}
-      </motion.div>
-    </>
+    </Sheet>
   )
 }
+
+interface Call { id: string; date: string }
+type SheetKind = 'call' | 'explain' | 'boosts' | null
+const UPDATED = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Dubai', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true }).format(new Date(data.generatedAt))
+const isoToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }
+const TABS = [
+  { key: 'discover', label: 'Discover', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><circle cx="12" cy="12" r="9" /><path d="M15.5 8.5l-2 5-5 2 2-5 5-2Z" /></svg> },
+  { key: 'business', label: 'For business', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="3" y="7" width="18" height="13" rx="2.5" /><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 13h18" /></svg> },
+] as const
 
 export default function App() {
   const [region, setRegionRaw] = useState<Region>('global')
   const [cat, setCat] = useState('all')
+  const [tab, setTab] = useState<'discover' | 'business'>('discover')
   const [open, setOpen] = useState<Trend | null>(null)
-  const [sheet, setSheet] = useState(false)
+  const [sheet, setSheet] = useState<SheetKind>(null)
+  const [calls, setCalls] = useState<Call[]>(() => { const c = store.get<Call[]>('early.calls', []); return Array.isArray(c) ? c.filter((x) => x && typeof x.id === 'string' && typeof x.date === 'string') : [] })
   const setRegion = (r: Region) => { setRegionRaw(r); setCat('all') }
-  const closeSheet = useCallback(() => setSheet(false), [])
-  const back = () => { setSheet(false); setOpen(null) }
+  const closeSheet = useCallback(() => setSheet(null), [])
+  const back = () => { setSheet(null); setOpen(null) }
+  const help = useCallback(() => setSheet('explain'), [])
+  const showBoosts = useCallback(() => setSheet('boosts'), [])
+  const callIt = () => {
+    if (open && !calls.some((c) => c.id === open.id)) {
+      const next = [{ id: open.id, date: isoToday() }, ...calls]
+      setCalls(next); store.set('early.calls', next)
+    }
+    setSheet('call')
+  }
+  const covered = !!open || !!sheet
   return (
     <MotionConfig reducedMotion="user">
       <div className="shell">
@@ -325,15 +347,32 @@ export default function App() {
           <p className="mt-4 text-[18px] leading-7 text-t2">See what's catching fire, before your feed does.</p>
           <ul className="num mt-8 space-y-2 text-[14px] text-t2">
             {data.stats.unique != null && <li><span className="font-bold text-t1">{data.stats.unique.toLocaleString('en-US')}</span> videos checked</li>}
-            <li><span className="font-bold text-t1">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts dropped</li>
+            <li><button onClick={showBoosts} className="underline decoration-t3 underline-offset-4 hover:text-t1"><span className="font-bold text-t1">{data.stats.boostsDropped.toLocaleString('en-US')}</span> paid boosts dropped</button></li>
             <li><span className="font-bold text-t1">{data.trends.length}</span> trends found</li>
           </ul>
           <p className="mt-8 text-[12px] leading-[18px] text-t3">Data: Oriane{SEP}Design references: Mobbin{SEP}Built with Devin</p>
         </aside>
         <main className="phone">
-          <Feed region={region} setRegion={setRegion} cat={cat} setCat={setCat} onOpen={setOpen} inert={!!open} />
-          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={() => setSheet(true)} inert={sheet} />}</AnimatePresence>
-          <AnimatePresence>{open && sheet && <CallSheet key="sheet" trend={open} onClose={closeSheet} />}</AnimatePresence>
+          <div className="absolute inset-0 flex flex-col">
+            <div className="relative flex-1">
+              {tab === 'discover'
+                ? <Feed region={region} setRegion={setRegion} cat={cat} setCat={setCat} onOpen={setOpen} inert={covered} onHelp={help} onBoosts={showBoosts} calls={calls} />
+                : <Business inert={covered} onOpen={setOpen} />}
+            </div>
+            <nav inert={covered} aria-label="Sections" className="grid flex-none grid-cols-2 border-t border-hairline bg-canvas pb-2 pt-1.5">
+              {TABS.map((t) => (
+                <button key={t.key} aria-current={tab === t.key ? 'page' : undefined} onClick={() => setTab(t.key)} className={`flex h-12 flex-col items-center justify-center gap-1 text-[11px] font-semibold ${tab === t.key ? 'text-t1' : 'text-t3'}`}>
+                  {t.icon}{t.label}
+                </button>
+              ))}
+            </nav>
+          </div>
+          <AnimatePresence>{open && <TrendPage key={open.id} trend={open} onBack={back} onCall={callIt} onHelp={help} inert={!!sheet} />}</AnimatePresence>
+          <AnimatePresence>
+            {open && sheet === 'call' && <CallSheet key="call" trend={open} onClose={closeSheet} />}
+            {sheet === 'explain' && <ExplainSheet key="explain" onClose={closeSheet} />}
+            {sheet === 'boosts' && <BoostSheet key="boosts" onClose={closeSheet} />}
+          </AnimatePresence>
         </main>
       </div>
     </MotionConfig>
